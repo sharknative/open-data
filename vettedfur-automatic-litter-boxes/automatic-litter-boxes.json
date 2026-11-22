@@ -103,9 +103,9 @@
     "q": "“empty the Litter-Robot 4 waste drawer as low as once every 8 days”"
    },
    "app": {
-    "v": "Wi-Fi app; 7-day history free, 2 years with Whisker+",
+    "v": "Wi-Fi app; 7-day history free, up to 4 years with Whisker+",
     "url": "https://www.litter-robot.com/litter-robot-4.html",
-    "q": "“upgrade to a Whisker+ membership with Litter-Robot 4, you will receive up to 2 years”"
+    "q": "“If you upgrade to a Whisker+ membership with Litter-Robot 4, you will receive up to 4 years”"
    },
    "refill": {
     "need": "optional",
@@ -228,9 +228,9 @@
     "q": "“go up to 10 days between emptying the waste drawer in a one-cat household”"
    },
    "app": {
-    "v": "Wi-Fi app; 7-day history free, 2 years with Whisker+",
+    "v": "Wi-Fi app; 7-day history free, up to 4 years with Whisker+",
     "url": "https://www.litter-robot.com/litter-robot-5.html",
-    "q": "“upgrade to a Whisker+ membership with Litter-Robot 5, you will receive up to 2 years”"
+    "q": "“If you upgrade to a Whisker+ membership with Litter-Robot 5, you will receive up to 4 years”"
    },
    "refill": {
     "need": "optional",
@@ -677,7 +677,7 @@
      184,
      184
     ],
-    "math": "homerunPET shop: gel 3-pack $19.99 (one a month), 30 bags $19.99 (one per 20-day bin)",
+    "math": "homerunPET shop: gel 3-pack regular price $19.99 (one a month), 30 bags regular price $19.99 (one per 20-day bin)",
     "src": [
      {
       "url": "https://homerunpet.com/products/fresh-gel-deodorizer-for-self-cleaning-litter-box-cs106",
@@ -685,11 +685,11 @@
      },
      {
       "url": "https://homerunpet.com/products/fresh-gel-deodorizer-for-self-cleaning-litter-box-cs106",
-      "q": "“Sale price $19.99 Quantity 3Pcs”"
+      "q": "“Sale price $18.00 Regular price $19.99”"
      },
      {
       "url": "https://homerunpet.com/products/waste-bags-for-cs106-self-cleaning-litter-box",
-      "q": "“Sale price $19.99 Quantity 30Pcs”"
+      "q": "“Sale price $18.00 Regular price $19.99”"
      }
     ]
    },
@@ -847,19 +847,11 @@
    "entry": {
     "v": "open tray (uncovered version)",
     "url": "https://www.petsafe.com/p/smart-self-cleaning-litter-box-scoopfree/PAL00-16807/",
-    "q": "“available as uncovered or hooded front-entry”"
+    "q": "“Type Uncovered Front-Entry”"
    },
-   "height": {
-    "v": "6.2 in tall overall (uncovered)",
-    "url": "https://www.petsafe.com/p/smart-self-cleaning-litter-box-scoopfree/PAL00-16807/",
-    "q": "“Product Dimensions (Uncovered) 27.6 x 19.1 x 6.2 inches”"
-   },
+   "height": null,
    "weight": null,
-   "footprint": {
-    "v": "27.6 x 19.1 x 6.2 in (uncovered)",
-    "url": "https://www.petsafe.com/p/smart-self-cleaning-litter-box-scoopfree/PAL00-16807/",
-    "q": "“Product Dimensions (Uncovered) 27.6 x 19.1 x 6.2 inches”"
-   },
+   "footprint": null,
    "drawer": {
     "v": "disposable tray, about once a month (one cat)",
     "url": "https://www.petsafe.com/p/smart-self-cleaning-litter-box-scoopfree/PAL00-16807/",
@@ -985,9 +977,9 @@
     "q": "“Footprint 19.69 × 21.65”"
    },
    "drawer": {
-    "v": "15 L, up to 15 days",
+    "v": "up to 14 days",
     "url": "https://cumrige.com/products/cumrige-self-cleaning-litter-box-m2",
-    "q": "“The 15L sealed waste bin stores up to 15 days of waste”"
+    "q": "“the M2 waste drawer can typically hold waste for approximately 14 days under normal use”"
    },
    "app": {
     "v": "Tuya Smart app (2.4 GHz)",
@@ -998,14 +990,14 @@
     "need": "maker refill",
     "what": "Cumrige drawer liners (sold by the maker)",
     "two": [
-     20,
-     20
+     22,
+     22
     ],
-    "math": "Cumrige shop: 60 liners $24.99; one liner per 15-day bin",
+    "math": "Cumrige shop: 60 liners $24.99; one liner per 14-day bin",
     "src": [
      {
       "url": "https://cumrige.com/products/cumrige-self-cleaning-litter-box-m2",
-      "q": "“The 15L sealed waste bin stores up to 15 days of waste”"
+      "q": "“the M2 waste drawer can typically hold waste for approximately 14 days under normal use”"
      },
      {
       "url": "https://cumrige.com/products/cumrige-stretchable-cat-litter-liners-durable",
@@ -1033,9 +1025,9 @@
    "maker": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
    "wmax": null,
    "entry": {
-    "v": "open top; 15.35 x 15.35 in entryway",
+    "v": "open top; 16.33 x 15.35 in entryway",
     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
-    "q": "“Entryway Size 15.35 × 15.35”"
+    "q": "“Entryway Size 16.33\" × 15.35\"”"
    },
    "height": null,
    "weight": null,
@@ -1045,27 +1037,27 @@
     "q": "“Dimensions 24 H × 21.25 W × 16.33 D”"
    },
    "drawer": {
-    "v": "10 L; empty every 5 days",
+    "v": "10 L, up to 15 days (1 cat)",
     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
-    "q": "“Empty the waste drawer every 5 days, and do not wait longer than 7 days”"
+    "q": "“The 10 L bin offers up to approximately 15 days of capacity for one cat under suitable conditions.”"
    },
    "app": {
     "v": "none (no app, no Wi-Fi)",
     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
-    "q": "“no app, no Wi-Fi, no fuss”"
+    "q": "“Three physical buttons. No app or Wi-Fi.”"
    },
    "refill": {
     "need": "maker refill",
     "what": "AS11 waste bags (sold by the maker)",
     "two": [
-     43,
-     61
+     30,
+     43
     ],
-    "math": "PetPivot shop: 60 bags $24.99; empty every 5 days, never past 7",
+    "math": "PetPivot shop: 60 bags $24.99; empty every 7-10 days below 30°C (86°F), every 3-5 days above",
     "src": [
      {
       "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
-      "q": "“Empty the waste drawer every 5 days, and do not wait longer than 7 days”"
+      "q": "“For one cat, check and empty the waste bin every 7–10 days below 30°C (86°F), or every 3–5 days above 30°C (86°F).”"
      },
      {
       "url": "https://petpivot.com/products/petpivot-waste-bag-3-rolls-for-autoscooper-11",
@@ -1078,9 +1070,9 @@
     ]
    },
    "watch": {
-    "t": "A 10 L bin, yet PetPivot says to empty it every 5 days and never wait past 7.",
+    "t": "PetPivot says to empty the bin every 7-10 days below 30°C (86°F) and every 3-5 days above that, so a warm room means more bags.",
     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
-    "q": "“Empty the waste drawer every 5 days, and do not wait longer than 7 days”"
+    "q": "“For one cat, check and empty the waste bin every 7–10 days below 30°C (86°F), or every 3–5 days above 30°C (86°F).”"
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-petpivot-as11"
   },
@@ -1122,18 +1114,18 @@
     "need": "maker refill",
     "what": "Meowant liner rolls",
     "two": [
-     58,
-     97
+     73,
+     122
     ],
-    "math": "Meowant shop: 3 rolls (60 liners) $23.99; a new liner every 3-5 days",
+    "math": "Meowant shop: 3 rolls (60 liners) $29.99; a new liner every 3-5 days",
     "src": [
      {
       "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
       "q": "“replace the liner every 3 to 5 days”"
      },
      {
-      "url": "https://meowant.com/products/meowant-litter-box-liners-roll-pack",
-      "q": "“price 23.99 pricecurrency usd”"
+      "url": "https://meowant.com/products/litter-box-liners",
+      "q": "“price 29.99 pricecurrency usd”"
      }
     ]
    },
@@ -1143,6 +1135,823 @@
     "q": "“the SC02 has a 3.6L waste bin and 51.7L toileting space”"
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc02"
+  },
+  {
+   "id": "max3",
+   "name": "PETKIT Purobot Max 3",
+   "short": "PETKIT Purobot Max 3",
+   "asin": "B0HNJQ5X9Y",
+   "img": "/products/vf-litter-max3.jpg",
+   "maker": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+   "wmax": 22,
+   "entry": {
+    "v": "10.51 x 10.74 in (267 x 273 mm)",
+    "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+    "q": "“10.51 x 10.74 in (267 x 273 mm)”"
+   },
+   "height": null,
+   "weight": {
+    "v": "3.3-22 lb",
+    "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+    "q": "“Cat Weight Limit: 3.3 - 22 lbs (1.5-10 kg)”"
+   },
+   "footprint": {
+    "v": "24.4 x 21.2 x 21.7 in (W x D x H)",
+    "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+    "q": "“Dimensions (W*D*H): 24.4 × 21.2 × 21.7 in (620 × 538 × 552 mm)”"
+   },
+   "drawer": {
+    "v": "7 L, up to 15 days (1 cat)",
+    "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+    "q": "“The 7L waste bin gives you up to 15 days hands-free in a single-cat home.”"
+   },
+   "app": {
+    "v": "PETKIT app (2.4 GHz Wi-Fi only)",
+    "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+    "q": "“App Connection: 2.4 GHz Wi-Fi”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "N50 waste-bin deodorizer",
+    "two": [
+     162,
+     162
+    ],
+    "math": "PETKIT shop: N50 3-pack $19.99, one piece every 30 days",
+    "src": [
+     {
+      "url": "https://www.petkit.com/products/odor-eliminator-n50",
+      "q": "“30 days / piece”"
+     },
+     {
+      "url": "https://www.petkit.com/products/odor-eliminator-n50",
+      "q": "“Sale price $19.99”"
+     },
+     {
+      "url": "https://www.petkit.com/products/odor-eliminator-n50",
+      "q": "“PUROBOT MAX 3, PUROBOT MAX PRO/2, PURAMAX/2”"
+     },
+     {
+      "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+      "q": "“The N50 sits right next to the waste bin”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Rated for cats up to 22 lb only; PETKIT tells owners of long or wide cats to check the entry size first.",
+    "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+    "q": "“Check the entry dimensions to guarantee a comfortable fit for your cat.”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-max3"
+  },
+  {
+   "id": "luma",
+   "name": "PETLIBRO Luma Smart Litter Box (open top, AI camera)",
+   "short": "PETLIBRO Luma",
+   "asin": "B0GTM9P94B",
+   "img": "/products/vf-litter-luma.jpg",
+   "maker": "https://petlibro.com/products/luma-smart-litter-box",
+   "wmax": 22,
+   "entry": {
+    "v": "17.4 in (44.2 cm) entrance; open top",
+    "url": "https://petlibro.com/products/luma-smart-litter-box",
+    "q": "“17.4 in (44.2 cm)”"
+   },
+   "height": {
+    "v": "none (open top)",
+    "url": "https://petlibro.com/products/luma-smart-litter-box",
+    "q": "“Open-top design for cats up to 22 lb”"
+   },
+   "weight": {
+    "v": "2.2-22 lb",
+    "url": "https://petlibro.com/products/luma-smart-litter-box",
+    "q": "“Designed for cats weighing between 2.2 lb (1 kg) and 22 lb (10 kg).”"
+   },
+   "footprint": {
+    "v": "23.3 x 22.5 x 28.1 in",
+    "url": "https://petlibro.com/products/luma-smart-litter-box",
+    "q": "“23.3 × 22.5 × 28.1 in (59.2 × 57.3 × 71.4 cm)”"
+   },
+   "drawer": {
+    "v": "11 L, up to 7 days (2 cats)",
+    "url": "https://petlibro.com/products/luma-smart-litter-box",
+    "q": "“2.9 gal (11 L) capacity, stores up to 7 days of waste for 2 cats”"
+   },
+   "app": {
+    "v": "Wi-Fi app (2.4/5 GHz); live view free, video playback paid",
+    "url": "https://petlibro.com/products/luma-smart-litter-box",
+    "q": "“Free live view (paid playback)”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "Luma carbon deodorizer + drawer liners (any fitting liner works)",
+    "two": [
+     199,
+     539
+    ],
+    "math": "PETLIBRO shop: carbon deodorizer $19.99, changed every 1-3 months; liners 2-pack (2 x 20) $19.99, one liner every 7-10 days for one cat",
+    "src": [
+     {
+      "url": "https://petlibro.com/products/luma-replacement-carbon-deodorizer",
+      "q": "“Luma Replacement Carbon Deodorizer (1 Pack) $19.99”"
+     },
+     {
+      "url": "https://petlibro.com/products/luma-replacement-carbon-deodorizer",
+      "q": "“We recommend changing the filter every 1 or 3 months, depending on your deodorizing settings and number of cats.”"
+     },
+     {
+      "url": "https://petlibro.com/products/luma-waste-drawer-liners",
+      "q": "“Luma Waste Drawer Liners (2 Pack) $19.99”"
+     },
+     {
+      "url": "https://petlibro.com/products/luma-waste-drawer-liners",
+      "q": "“Leak-proof liners with drawstring (20 pieces)”"
+     },
+     {
+      "url": "https://petlibro.com/products/luma-waste-drawer-liners",
+      "q": "“Change the liner once every 7 to 10 days for a single cat.”"
+     },
+     {
+      "url": "https://petlibro.com/products/luma-waste-drawer-liners",
+      "q": "“You can use any liners that fit the drawer”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Needs a hard floor: on carpet the weight sensor misreads and the safety checks weaken.",
+    "url": "https://petlibro.com/products/luma-smart-litter-box",
+    "q": "“Placing it on a carpet may cause inaccurate weight readings and reduce the effectiveness of its triple-safety check system.”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-luma"
+  },
+  {
+   "id": "catlink-ultra",
+   "name": "CATLINK Scooper Pro Ultra (camera)",
+   "short": "CATLINK Pro Ultra",
+   "asin": "B0DSCFTSTQ",
+   "img": "/products/vf-litter-catlink-ultra.jpg",
+   "maker": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+   "wmax": 22,
+   "entry": {
+    "v": "13 x 10.6 in (entrance 14 in high)",
+    "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+    "q": "“Entrance Height: 14\" (35.5cm) Entrance Size: 13\" x 10.6\" (33cm x 27cm)”"
+   },
+   "height": null,
+   "weight": {
+    "v": "3.3-22 lb",
+    "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+    "q": "“Suitable for cats weighing between 3.3 lbs to 22 lbs (1.5kg – 10kg)”"
+   },
+   "footprint": {
+    "v": "22.8 x 23.6 x 28 in (W x D x H)",
+    "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+    "q": "“Height: 28\" (71cm) Width: 22.8\" (58cm) Depth: 23.6\" (60cm)”"
+   },
+   "drawer": {
+    "v": "13 L, up to 14 days (1 cat)",
+    "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+    "q": "“Scooper Ultra For Multi-Cat 14-day Waste Capacity for 1 Cat”"
+   },
+   "app": {
+    "v": "Wi-Fi app (2.4/5 GHz) with 1080p camera",
+    "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+    "q": "“The Scooper Pro Ultra supports both 2.4GHz and 5GHz Wi-Fi”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "CATLINK carbon filter sets (every 2 months); maker bags optional, any bag that fits works",
+    "two": [
+     360,
+     400
+    ],
+    "math": "CATLINK shop: carbon filter set $29.99 replaced every 2 months is 12 sets; high end adds one 4-roll pack of 80 bags $39.99",
+    "src": [
+     {
+      "url": "https://www.catlinkus.com/products/catlink-activated-carbon-cotton-filter-for-scooper-luxury-pro-x-young-x",
+      "q": "“replaced every 2 months”"
+     },
+     {
+      "url": "https://www.catlinkus.com/products/catlink-activated-carbon-cotton-filter-for-scooper-luxury-pro-x-young-x",
+      "q": "“$29.99”"
+     },
+     {
+      "url": "https://www.catlinkus.com/products/catlink-scooper-waste-bag-4-roll",
+      "q": "“20 Waste Bags / Roll”"
+     },
+     {
+      "url": "https://www.catlinkus.com/products/catlink-scooper-waste-bag-4-roll",
+      "q": "“$39.99”"
+     },
+     {
+      "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+      "q": "“the Ultra's drawer is compatible with standard trash bags as long as they fit”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "The spec sheet says 3.3 lb and up, but the FAQ says it is not suitable for cats under 3 kg (about 6.6 lb).",
+    "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+    "q": "“it is not suitable for cats weighing less than 3 kilograms”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catlink-ultra"
+  },
+  {
+   "id": "catlink-scoop-robot-pro",
+   "name": "CATLINK Scoop Robot Pro (dual camera)",
+   "short": "CATLINK Scoop Robot Pro",
+   "asin": "B0GZ3C5ZTF",
+   "img": "/products/vf-litter-catlink-scoop-robot-pro.jpg",
+   "maker": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+   "wmax": null,
+   "entry": {
+    "v": "17 in wide (height not published)",
+    "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+    "q": "“The 17-inch-wide entrance”"
+   },
+   "height": null,
+   "weight": null,
+   "footprint": {
+    "v": "21.3 x 25.2 x 32.1 in (W x D x H)",
+    "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+    "q": "“Width: 21.3 in (540 mm) Depth: 25.2 in (640 mm) Height: 32.1 in (815 mm)”"
+   },
+   "drawer": {
+    "v": "12 L (page also lists 15 L); days not published",
+    "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+    "q": "“Large 12L waste bin for extended hands-free use”"
+   },
+   "app": {
+    "v": "Wi-Fi app (5 GHz) with 2 cameras; cloud video free for year one",
+    "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+    "q": "“High-speed 5GHz Wi-Fi connectivity”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "C70 odor eliminator + Open-X / Scoop Robot Pro waste bags",
+    "two": [
+     204,
+     204
+    ],
+    "math": "CATLINK shop: odor eliminator 3-pack $18.99 (30 days each), 2 rolls of 20 bags $19.90 (one bag a week)",
+    "src": [
+     {
+      "url": "https://www.catlinkus.com/products/odor-eliminator-refill-pack-for-all-catlink-cat-litter-box",
+      "q": "“provides up to 30 days of continuous odor control per unit”"
+     },
+     {
+      "url": "https://www.catlinkus.com/products/odor-eliminator-refill-pack-for-all-catlink-cat-litter-box",
+      "q": "“$18.99”"
+     },
+     {
+      "url": "https://www.catlinkus.com/products/catlink-waste-bag-for-scooper-open-x",
+      "q": "“When replaced once every 7 days, one roll lasts up to 140 days”"
+     },
+     {
+      "url": "https://www.catlinkus.com/products/catlink-waste-bag-for-scooper-open-x",
+      "q": "“$19.90”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Cloud video playback is a one-year free trial, then a paid CATLINK cloud plan.",
+    "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+    "q": "“Every device includes a one-year complimentary trial of cloud video playback”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catlink-scoop-robot-pro"
+  },
+  {
+   "id": "catgenie-ai",
+   "name": "CatGenie A.I. (self-washing, plumbed in)",
+   "short": "CatGenie A.I.",
+   "asin": "B0CP9QTP72",
+   "img": "/products/vf-litter-catgenie-ai.jpg",
+   "maker": "https://www.catgenie.com/products/catgenie-whoosh",
+   "wmax": 20,
+   "entry": {
+    "v": "open bowl (19.25 in inside width)",
+    "url": "https://www.catgenie.com/pages/faq",
+    "q": "“adapts to the inside width of 19.25\" of the CatGenie”"
+   },
+   "height": null,
+   "weight": {
+    "v": "up to 20 lb",
+    "url": "https://www.catgenie.com/pages/faq",
+    "q": "“two cats who weigh up to 20 lbs each”"
+   },
+   "footprint": {
+    "v": "19.25 x 24.5 x 21 in (W x D x H)",
+    "url": "https://www.catgenie.com/pages/faq",
+    "q": "“All CatGenie models are 19.25\" wide, 24.5\" long and 21\" high, including the removable Cartridge”"
+   },
+   "drawer": {
+    "v": "none (waste is flushed down a drain)",
+    "url": "https://www.catgenie.com/products/catgenie-whoosh",
+    "q": "“Washable Granules are thoroughly washed and cleaned and all waste is flushed away.”"
+   },
+   "app": {
+    "v": "CatGenie app (Wi-Fi)",
+    "url": "https://www.catgenie.com/products/catgenie-whoosh",
+    "q": "“Lifetime Access to CatGenie App”"
+   },
+   "refill": {
+    "need": "required",
+    "what": "SaniSolution cartridges + Washable Granules (the box will not run without a cartridge)",
+    "two": [
+     316,
+     551
+    ],
+    "math": "CatGenie shop: SaniSolution cartridge $25.99 every 1.5-3 months (8-16 in 2 years) + Washable Granules box $26.99 every 5-6 months for one cat (4-5 boxes)",
+    "src": [
+     {
+      "url": "https://www.catgenie.com/pages/how-catgenie-compares",
+      "q": "“change cartridge every 1.5-3 months & add Washable Granules”"
+     },
+     {
+      "url": "https://www.catgenie.com/products/sanisolution-cartridge-scent-free",
+      "q": "“$25.99”"
+     },
+     {
+      "url": "https://www.catgenie.com/pages/faq",
+      "q": "“A single box of Washable Granules can last most single-cat families 5-6 months under normal usage”"
+     },
+     {
+      "url": "https://www.catgenie.com/products/washable-granules",
+      "q": "“$26.99”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "It needs a cold-water line, a drain or toilet, power and Wi-Fi, and stops without a SaniSolution cartridge.",
+    "url": "https://www.catgenie.com/products/sanisolution-cartridge-scent-free",
+    "q": "“The CatGenie will not run without a SaniSolution Cartridge”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catgenie-ai"
+  },
+  {
+   "id": "catgenie-whoosh",
+   "name": "CatGenie Whoosh (self-flushing, plumbed in)",
+   "short": "CatGenie Whoosh",
+   "asin": "B0FCH32Z2N",
+   "img": "/products/vf-litter-catgenie-whoosh.jpg",
+   "maker": "https://www.catgenie.com/products/catgenie-whoosh",
+   "wmax": 20,
+   "entry": {
+    "v": "open bowl (19.25 in inside width)",
+    "url": "https://www.catgenie.com/pages/faq",
+    "q": "“adapts to the inside width of 19.25\" of the CatGenie”"
+   },
+   "height": null,
+   "weight": {
+    "v": "up to 20 lb",
+    "url": "https://www.catgenie.com/pages/faq",
+    "q": "“one-three cats who weigh up to 20 lbs”"
+   },
+   "footprint": {
+    "v": "19.25 x 24.5 x 21 in (W x D x H)",
+    "url": "https://www.catgenie.com/pages/faq",
+    "q": "“All CatGenie models are 19.25\" wide, 24.5\" long and 21\" high, including the removable Cartridge”"
+   },
+   "drawer": {
+    "v": "none (waste is flushed down a drain)",
+    "url": "https://www.catgenie.com/pages/catgenie-whoosh-vs-other-automatic-cat-litter-boxes",
+    "q": "“No need — waste is flushed away immediately”"
+   },
+   "app": {
+    "v": "CatGenie app (Wi-Fi)",
+    "url": "https://www.catgenie.com/products/catgenie-whoosh",
+    "q": "“Lifetime Access to CatGenie App”"
+   },
+   "refill": {
+    "need": "required",
+    "what": "Whoosh flushable litter + SaniSolution cartridge (Whoosh-only litter, so it is counted here)",
+    "two": [
+     348,
+     424
+    ],
+    "math": "CatGenie shop: one 5 lb bag a month for one cat is 24 bags; 4 x 6+1 combo $86.99 or 8 x 3+1 combo $52.99, each combo includes a SaniSolution cartridge",
+    "src": [
+     {
+      "url": "https://www.catgenie.com/pages/faq",
+      "q": "“With one cat, one bag typically lasts about a month”"
+     },
+     {
+      "url": "https://www.catgenie.com/products/whoosh-super-clumping-cat-litter-6-1-combo",
+      "q": "“Includes : 6-Whoosh Super Clumping Natural Litter Bags 1-SaniSolution Cartridge”"
+     },
+     {
+      "url": "https://www.catgenie.com/products/whoosh-super-clumping-cat-litter-6-1-combo",
+      "q": "“$86.99”"
+     },
+     {
+      "url": "https://www.catgenie.com/products/whoosh-super-clumping-3-1-combo",
+      "q": "“Includes : 3-Whoosh Super Clumping Natural Litter Bags 1-SaniSolution Cartridge”"
+     },
+     {
+      "url": "https://www.catgenie.com/products/whoosh-super-clumping-3-1-combo",
+      "q": "“$52.99”"
+     },
+     {
+      "url": "https://www.catgenie.com/products/whoosh-super-clumping-3-1-combo",
+      "q": "“FOR USE ONLY IN THE CATGENIE WHOOSH”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Plumbed install: it needs a cold-water line, a laundry drain or toilet, a power outlet and Wi-Fi.",
+    "url": "https://www.catgenie.com/products/catgenie-whoosh",
+    "q": "“Cold water line, laundry drainpipe or toilet, electric outlet and Wi-Fi required for one-time setup.”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catgenie-whoosh"
+  },
+  {
+   "id": "sc01",
+   "name": "Meowant SC01",
+   "short": "Meowant SC01",
+   "asin": "B0B87Q6Y2V",
+   "img": "/products/vf-litter-sc01.jpg",
+   "maker": "https://meowant.com/products/self-cleaning-cat-litter-box",
+   "wmax": 18,
+   "entry": {
+    "v": "4.8 in step-in height (width not published)",
+    "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+    "q": "“Entrance Height 4.8 in”"
+   },
+   "height": null,
+   "weight": {
+    "v": "3-18 lb",
+    "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+    "q": "“The SC01 is suitable for cats over 4 months old weighing approximately 3 to 18 lbs”"
+   },
+   "footprint": {
+    "v": "20.87 x 21.85 x 20.4 in",
+    "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+    "q": "“LxWxH 20.87x21.85x 20.4 inches”"
+   },
+   "drawer": {
+    "v": "5 L (days not published)",
+    "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+    "q": "“Litter Bin Capacity 5L”"
+   },
+   "app": {
+    "v": "App control with cat health monitoring",
+    "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+    "q": "“APP Monitors Cat Health Status”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "Meowant liners (SC01/SC02/SC09)",
+    "two": [
+     73,
+     122
+    ],
+    "math": "Meowant shop: 60-pack of liners $29.99; a new liner every 3-5 days",
+    "src": [
+     {
+      "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+      "q": "“replace the liner every 3 to 5 days”"
+     },
+     {
+      "url": "https://meowant.com/products/litter-box-liners",
+      "q": "“Fits MeoWant SC01 & SC02 &SC09 self-cleaning litter boxes”"
+     },
+     {
+      "url": "https://meowant.com/products/litter-box-liners",
+      "q": "“price 29.99 pricecurrency usd”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Meowant's own SC01 page gives two cat weight limits (18 lb and 22 lb) and two bin sizes (5 L and 6 L).",
+    "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+    "q": "“The SC01 is intended for cats over 4 months old weighing approximately 3 to 22 lbs”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc01"
+  },
+  {
+   "id": "sc09",
+   "name": "Meowant SC09 (106L)",
+   "short": "Meowant SC09",
+   "asin": "B0FY2RH612",
+   "img": "/products/vf-litter-sc09.jpg",
+   "maker": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+   "wmax": 30,
+   "entry": {
+    "v": "8 in step-in height (width not published)",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+    "q": "“Entrance Height 8 in”"
+   },
+   "height": null,
+   "weight": {
+    "v": "3.3-30 lb",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+    "q": "“Cat Weight 3.3-30lbs”"
+   },
+   "footprint": {
+    "v": "24.8 x 20 x 22.48 in",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+    "q": "“L×W×H 24.8×20×22.48 inches”"
+   },
+   "drawer": {
+    "v": "6.7 L, up to 14 days",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+    "q": "“6.7L Extra-Large Waste Container Go up to 14 days without emptying”"
+   },
+   "app": {
+    "v": "AIRPET app, 2.4 GHz Wi-Fi only",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+    "q": "“Supports 2.4GHz Wi-Fi only. With the AIRPET APP”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "Meowant liners (SC01/SC02/SC09)",
+    "two": [
+     73,
+     122
+    ],
+    "math": "Meowant shop: 60-pack of liners $29.99; a new liner every 3-5 days (the deodorizer Meowant says to swap about every 15 days is not counted)",
+    "src": [
+     {
+      "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+      "q": "“The manual recommends replacing the waste liner every 3 to 5 days and the deodorizer approximately every 15 days”"
+     },
+     {
+      "url": "https://meowant.com/products/litter-box-liners",
+      "q": "“Fits MeoWant SC01 & SC02 &SC09 self-cleaning litter boxes”"
+     },
+     {
+      "url": "https://meowant.com/products/litter-box-liners",
+      "q": "“price 29.99 pricecurrency usd”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Meowant does not recommend it for cats with real mobility limits; the entry is 8 in up.",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+    "q": "“It is not recommended for cats with significant mobility limitations or difficulty entering or leaving the litter box”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc09"
+  },
+  {
+   "id": "sc10",
+   "name": "Meowant SC10 (open top)",
+   "short": "Meowant SC10",
+   "asin": "B0GX1642VT",
+   "img": "/products/vf-litter-sc10.jpg",
+   "maker": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+   "wmax": 30,
+   "entry": {
+    "v": "9.48 in step-in height (open top)",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+    "q": "“Entrance Height 9.48 in”"
+   },
+   "height": {
+    "v": "none (open top)",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+    "q": "“The open-top design allows cats to enter and exit freely at any time”"
+   },
+   "weight": {
+    "v": "up to 30 lb",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+    "q": "“Multi-cat households (up to 30 lbs)”"
+   },
+   "footprint": {
+    "v": "25.79 x 16.93 x 21.26 in",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+    "q": "“L×W×H 25.79\"×16.93\"×21.26\"”"
+   },
+   "drawer": {
+    "v": "11.9 L, up to 15 days",
+    "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+    "q": "“An 11.9L waste drawer offers up to 15 days without scooping”"
+   },
+   "app": {
+    "v": "App optional; on-unit display logs visits",
+    "url": "https://cdn.shopify.com/s/files/1/0697/3466/2441/files/MW-SC10_user_manaul.pdf?v=1793607111",
+    "q": "“you can use the litter box with control button only or download APP”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "Meowant SC10 liner rolls",
+    "two": [
+     73,
+     122
+    ],
+    "math": "Meowant shop: 3 rolls (60 bags) $29.99; a new liner every 3-5 days",
+    "src": [
+     {
+      "url": "https://cdn.shopify.com/s/files/1/0697/3466/2441/files/MW-SC10_user_manaul.pdf?v=1793607111",
+      "q": "“We recommend to replace every 3 to 5 days to avoid bacteria growth”"
+     },
+     {
+      "url": "https://meowant.com/products/meowant-sc10-litter-box-liners-roll-pack-20-bags-roll",
+      "q": "“3 Rolls (60 Bags)”"
+     },
+     {
+      "url": "https://meowant.com/products/meowant-sc10-litter-box-liners-roll-pack-20-bags-roll",
+      "q": "“price 29.99 pricecurrency usd”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Sold as up to 15 days, but the manual advises a fresh liner daily in summer and every 2-3 days in spring/autumn for one cat.",
+    "url": "https://cdn.shopify.com/s/files/1/0697/3466/2441/files/MW-SC10_user_manaul.pdf?v=1793607111",
+    "q": "“For a single cat, we recommend replacing daily in summer, and every 2-3 days in spring/autumn”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc10"
+  },
+  {
+   "id": "neakasa-m9",
+   "name": "Neakasa M9 (open-view)",
+   "short": "Neakasa M9",
+   "asin": "B0HC6Y2MS3",
+   "img": "/products/vf-litter-neakasa-m9.jpg",
+   "maker": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+   "wmax": null,
+   "entry": {
+    "v": "10.2 in step-in height (open-view cabin)",
+    "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+    "q": "“Entry Height 26cm / 10.2''”"
+   },
+   "height": null,
+   "weight": null,
+   "footprint": {
+    "v": "26 x 22 x 25.7 in",
+    "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+    "q": "“Product Dimensions 660 × 560 × 654 mm / 26'' x 22'' x 25.7''”"
+   },
+   "drawer": {
+    "v": "6 L, up to 7-10 days (1 cat)",
+    "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+    "q": "“Usually you only need to empty the waste container about 7-10 days for one cat”"
+   },
+   "app": {
+    "v": "Neakasa app",
+    "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+    "q": "“Smart Control Yes, Android & iOS App”"
+   },
+   "refill": {
+    "need": "optional",
+    "what": "Neakasa M9 waste bags (optional; any bag that fits works)",
+    "two": [
+     0,
+     0
+    ],
+    "opt": 160,
+    "math": "Neakasa shop: 2 rolls (30 bags) $19.99, about 3-5 months for one cat, so 4.8-8 packs in two years ($96-$160, optional). PureTower filter (3-6 months) has no listed shop price and is not counted",
+    "src": [
+     {
+      "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+      "q": "“Yes, you can use any bag that fits in the waste drawer”"
+     },
+     {
+      "url": "https://neakasa.com/products/neakasa-m9-replacement-waste-bags-2-rolls",
+      "q": "“Estimated usage time: about 3–5 months for one cat”"
+     },
+     {
+      "url": "https://neakasa.com/products/neakasa-m9-replacement-waste-bags-2-rolls",
+      "q": "“price 19.99 pricecurrency usd”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "Neakasa says no crystal, tofu or mixed litter; it wants 2-4 mm bentonite or mineral litter.",
+    "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+    "q": "“M9 works best with uniform 2–4 mm bentonite clay litter or mineral litter”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-neakasa-m9"
+  },
+  {
+   "id": "crystal-pro-legacy",
+   "name": "PetSafe ScoopFree Crystal Pro Legacy (front-entry hood)",
+   "short": "PetSafe ScoopFree Crystal Pro Legacy",
+   "asin": "B07X3XFB6K",
+   "img": "/products/vf-litter-crystal-pro-legacy.jpg",
+   "maker": "https://www.petsafe.com/p/automatic-litter-box-scoopfree-pro-legacy/PAL00-16805/",
+   "wmax": 15,
+   "entry": null,
+   "height": null,
+   "weight": {
+    "v": "up to 15 lb",
+    "url": "https://cdn.sanity.io/files/d075r9p6/production/cab271c320a49e42a84525cc3f41b8b7cd0ed721.pdf",
+    "q": "“Best for cats under 15 lb”"
+   },
+   "footprint": {
+    "v": "27.6 x 19.1 x 16.0 in (front-entry hood)",
+    "url": "https://www.petsafe.com/p/automatic-litter-box-scoopfree-pro-legacy/PAL00-16805/",
+    "q": "“Product Dimensions (Front-Entry) 27.6 x 19.1 x 16.0 Inches”"
+   },
+   "drawer": {
+    "v": "disposable tray, up to 30 days (1 cat)",
+    "url": "https://www.petsafe.com/p/automatic-litter-box-scoopfree-pro-legacy/PAL00-16805/",
+    "q": "“A single tray can last up to 30 days in a single-cat home”"
+   },
+   "app": null,
+   "refill": {
+    "need": "required",
+    "what": "PetSafe disposable crystal trays (the box takes crystal trays only)",
+    "two": [
+     568,
+     852
+    ],
+    "math": "PetSafe shop: 6-pack of trays $139.99; one tray every 20-30 days for one cat is 12-18 trays a year",
+    "src": [
+     {
+      "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-6-pack/PAC00-14377/",
+      "q": "“Fresh Crystal 6-Pack 35% Off First Autoship $139.99”"
+     },
+     {
+      "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-1-pack/PAC00-14229/",
+      "q": "“in a single-cat household, one tray can last up to 30 days”"
+     },
+     {
+      "url": "https://support.petsafe.net/product-support/scoopfree-ultra-self-cleaning-litter-box/",
+      "q": "“replacing the litter tray every 20 - 30 days for one cat, every 10 - 15 days for 2 cats, or every 7 - 10 days for 3 cats”"
+     },
+     {
+      "url": "https://www.petsafe.com/p/automatic-litter-box-scoopfree-pro-legacy/PAL00-16805/",
+      "q": "“Designed to work exclusively with crystal litter”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "PetSafe's manual says it is not meant for disabled or very old cats, and rates it best under 15 lb.",
+    "url": "https://cdn.sanity.io/files/d075r9p6/production/cab271c320a49e42a84525cc3f41b8b7cd0ed721.pdf",
+    "q": "“Not intended for use by handicapped, incapacitated or very old cats”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-crystal-pro-legacy"
+  },
+  {
+   "id": "petpivot-as12-lite",
+   "name": "PetPivot AutoScooper 12 Lite (open top)",
+   "short": "PetPivot AS12 Lite",
+   "asin": "B0GL7G2SXC",
+   "img": "/products/vf-litter-petpivot-as12-lite.jpg",
+   "maker": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+   "wmax": null,
+   "entry": {
+    "v": "open top (12.4 in entrance height)",
+    "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+    "q": "“Entrance Height 31.5 cm / 12.4 in”"
+   },
+   "height": {
+    "v": "none (open top)",
+    "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+    "q": "“help keep the open-top unit stable during use”"
+   },
+   "weight": {
+    "v": "3 lb minimum; no maximum published",
+    "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+    "q": "“Automatic mode is intended for cats over 3 lb and older than 6 months”"
+   },
+   "footprint": {
+    "v": "21.06 W x 15.75 D x 21.85 H in",
+    "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+    "q": "“Height 55.5 cm / 21.85 in Width 53.5 cm / 21.06 in Depth 40 cm / 15.75 in”"
+   },
+   "drawer": {
+    "v": "8 L, up to about 12 days (1 cat)",
+    "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+    "q": "“The 8 L bin offers up to approximately 12 days of capacity for one cat under suitable conditions”"
+   },
+   "app": {
+    "v": "none (no app, no Wi-Fi)",
+    "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+    "q": "“Simple physical controls work without Bluetooth or Wi-Fi”"
+   },
+   "refill": {
+    "need": "maker refill",
+    "what": "AS12 waste bags (sold by the maker)",
+    "two": [
+     30,
+     61
+    ],
+    "math": "PetPivot shop: 60 bags $24.99; empty every 7-10 days (product page) or every 5 days, max 7 (manual)",
+    "src": [
+     {
+      "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+      "q": "“check and empty the waste bin every 7–10 days below 30°C (86°F)”"
+     },
+     {
+      "url": "https://cdn.shopify.com/s/files/1/0563/2075/3760/files/AS12_Instruction_Manual_compressed.pdf?v=1772105544",
+      "q": "“every 5 days for a single-cat household, with a maximum limit of 7 days”"
+     },
+     {
+      "url": "https://petpivot.com/products/autoscooper-12-litter-bags-3-rolls-60-pcs",
+      "q": "“Sized for the AutoScooper 12 Lite waste drawer. 60 bags, 3 rolls”"
+     },
+     {
+      "url": "https://petpivot.com/products/autoscooper-12-litter-bags-3-rolls-60-pcs",
+      "q": "“US$24.99”"
+     }
+    ]
+   },
+   "watch": {
+    "t": "PetPivot's page says empty every 7-10 days in mild weather; its manual says every 5 days for one cat, never past 7.",
+    "url": "https://cdn.shopify.com/s/files/1/0563/2075/3760/files/AS12_Instruction_Manual_compressed.pdf?v=1772105544",
+    "q": "“every 5 days for a single-cat household, with a maximum limit of 7 days”"
+   },
+   "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-petpivot-as12-lite"
   }
  ]
 }

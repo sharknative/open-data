@@ -1,6 +1,6 @@
 {
- "_readme": "FirstPrintCheck first-printer data, as of 2026-10-23. One record per beginner printer already ranked on a firstprintcheck.com comparison page (pages = the comparison slugs). Every non-empty spec cell carries the maker page it came from (src) and the exact phrase on that page (quote); cite_html repeats the pair for the quote checker. null = not on the maker page we read. Prices are not stored here: the tool page prints Amazon's dated price at build time.",
- "asOf": "2026-10-23",
+ "_readme": "FirstPrintCheck first-printer data, as of 2026-11-19. One record per consumer FDM printer under $1,500 on Amazon (pages = the firstprintcheck.com comparison slugs that rank it; empty = not ranked on a page yet). Every non-empty spec cell carries the maker page it came from (src) and the exact phrase on that page (quote); cite_html repeats the pair for the quote checker. null = not on the maker page we read. Prices are not stored here: the tool page prints Amazon's dated price at build time.",
+ "asOf": "2026-11-19",
  "license": "CC BY 4.0",
  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
  "credit": "https://firstprintcheck.com/tools/first-printer-picker/",
@@ -579,6 +579,1065 @@
    "noise": null,
    "local": null,
    "url": "https://firstprintcheck.com/tools/first-printer-picker/#flashforge-ad5x"
+  },
+  {
+   "id": "prusa-mk4s",
+   "brand": "Prusa",
+   "model": "MK4S",
+   "asin": "B0DLKM9FZY",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "no; maker sells an enclosure kit",
+    "unit": "",
+    "src": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "quote": "house the MK4S in an Enclosure."
+   },
+   "build": {
+    "value": "250 x 210 x 220",
+    "unit": "mm",
+    "src": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "quote": "Build Volume 250 x 210 x 220 mm | 9.84 x 8.3 x 8.6 in"
+   },
+   "footprint": {
+    "value": "500 x 550 x 400",
+    "unit": "mm",
+    "src": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "quote": "Printer dimensions (without spool) 7 kg, 500×550×400 mm; 19.6×21.6×15.7 in (X×Y×Z)"
+   },
+   "nozzle": {
+    "value": 290,
+    "unit": "C",
+    "src": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "quote": "Max nozzle temperature 290 °C / 554 °F"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "quote": "Max heatbed temperature 120 °C / 248 °F"
+   },
+   "abs": {
+    "value": "ABS listed only with the optional enclosure add-on; ASA also listed only with it",
+    "unit": "",
+    "src": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "quote": "PLA, PETG, Flex, PVA, PC, PP, CPE, PVB and when using the Original Prusa Enclosure with filtration add-on ABS, ASA, HIPS, PA"
+   },
+   "multicolor": {
+    "value": "MMU3 (add-on or bundle)",
+    "unit": "",
+    "src": "https://www.prusa3d.com/product/original-prusa-mk4s/",
+    "quote": "+ Multi Material Upgrade MMU3 assembled"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#prusa-mk4s"
+  },
+  {
+   "id": "prusa-core-one-plus",
+   "brand": "Prusa",
+   "model": "CORE One+",
+   "asin": "B0G65QTG7W",
+   "pages": [],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://www.prusa3d.com/product/prusa-core-one/",
+    "quote": "fully enclosed CoreXY 3D printer"
+   },
+   "build": {
+    "value": "250 x 220 x 270",
+    "unit": "mm",
+    "src": "https://www.prusa3d.com/product/prusa-core-one/",
+    "quote": "Build Volume 250 × 220 × 270 mm | 9.8 × 8.6 × 10.6 in"
+   },
+   "footprint": {
+    "value": "415 x 444 x 555",
+    "unit": "mm",
+    "src": "https://www.prusa3d.com/product/prusa-core-one/",
+    "quote": "Printer dimensions 22.5 kg, 415 × 444 × 555 mm; 16.3 × 17.5 × 21.8 in (X×Y×Z)"
+   },
+   "nozzle": {
+    "value": 290,
+    "unit": "C",
+    "src": "https://www.prusa3d.com/product/prusa-core-one/",
+    "quote": "Max nozzle temperature 290 °C / 554 °F"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://www.prusa3d.com/product/prusa-core-one/",
+    "quote": "Max heatbed temperature 120 °C / 248 °F"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://www.prusa3d.com/product/prusa-core-one/",
+    "quote": "PLA, PETG, Flex, PVA, PC, PP, CPE, PVB (Advanced: ABS, ASA, HIPS, PA)"
+   },
+   "multicolor": {
+    "value": "MMU3 (add-on)",
+    "unit": "",
+    "src": "https://www.prusa3d.com/product/prusa-core-one/",
+    "quote": "MMU3: Multi-Color Printing (Available Now)"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#prusa-core-one-plus"
+  },
+  {
+   "id": "qidi-plus4",
+   "brand": "QIDI",
+   "model": "Plus4",
+   "asin": "B0DBQ8MZX6",
+   "pages": [],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://qidi3d.com/pages/qidi-plus-4-techspecs",
+    "quote": "Enclosed 3D Printer 305×305×280mm"
+   },
+   "build": {
+    "value": "305 x 305 x 280",
+    "unit": "mm",
+    "src": "https://qidi3d.com/pages/qidi-plus-4-techspecs",
+    "quote": "Print Size (W*D*H) 305*305*280 mm"
+   },
+   "footprint": {
+    "value": "505 x 487 x 550",
+    "unit": "mm",
+    "src": "https://qidi3d.com/pages/qidi-plus-4-techspecs",
+    "quote": "Printer Dimensions 505*487*550 mm"
+   },
+   "nozzle": {
+    "value": 370,
+    "unit": "C",
+    "src": "https://qidi3d.com/pages/qidi-plus-4-techspecs",
+    "quote": "Print Head Temperature ≤ 370℃"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://qidi3d.com/pages/qidi-plus-4-techspecs",
+    "quote": "Hot Bed Temperature ≤ 120℃"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://qidi3d.com/pages/qidi-plus-4-techspecs",
+    "quote": "Supported Filament PLA, ABS, ASA, PETG，TPU,PA, PC"
+   },
+   "multicolor": {
+    "value": "QIDI Box (add-on or combo)",
+    "unit": "",
+    "src": "https://qidi3d.com/pages/qidi-plus-4-techspecs",
+    "quote": "Multi-Color Printing Compatible with QIDI Box(Multi-color)"
+   },
+   "noise": null,
+   "local": {
+    "value": "LAN-only access option",
+    "unit": "",
+    "src": "https://qidi3d.com/products/plus4-3d-printer",
+    "quote": "options for remote cloud access or secure LAN-only access"
+   },
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#qidi-plus4"
+  },
+  {
+   "id": "qidi-q2",
+   "brand": "QIDI",
+   "model": "Q2",
+   "asin": "B0FDWK8JD6",
+   "pages": [
+    "which-enclosed-3d-printers-reach-340c-for-pps-cf"
+   ],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://qidi3d.com/products/qidi-q2",
+    "quote": "Enclosed 3D Printer | Easy Setup & High Precision"
+   },
+   "build": {
+    "value": "270 x 270 x 256",
+    "unit": "mm",
+    "src": "https://qidi3d.com/products/qidi-q2",
+    "quote": "Print Size (W*D*H) 270*270*256 mm"
+   },
+   "footprint": {
+    "value": "402 x 438 x 494",
+    "unit": "mm",
+    "src": "https://qidi3d.com/products/qidi-q2",
+    "quote": "Printer Dimensions 402*438*494 mm"
+   },
+   "nozzle": {
+    "value": 370,
+    "unit": "C",
+    "src": "https://qidi3d.com/products/qidi-q2",
+    "quote": "Print Head Temperature ≤ 370℃"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://qidi3d.com/products/qidi-q2",
+    "quote": "Hot Bed Temperature ≤ 120℃"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://qidi3d.com/products/qidi-q2",
+    "quote": "PLA, ABS, ASA, PETG, TPU, PA, PC"
+   },
+   "multicolor": {
+    "value": "QIDI Box (add-on or combo)",
+    "unit": "",
+    "src": "https://qidi3d.com/products/qidi-q2",
+    "quote": "Multi-Color Printing Compatible with QIDI Box(Multi-color)"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#qidi-q2"
+  },
+  {
+   "id": "qidi-plus5",
+   "brand": "QIDI",
+   "model": "Plus5",
+   "asin": "B0H5BMC2JQ",
+   "pages": [
+    "which-enclosed-3d-printers-reach-340c-for-pps-cf"
+   ],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://qidi3d.com/products/plus5",
+    "quote": "Enclosed Structure & 3-Stage Air Filter"
+   },
+   "build": {
+    "value": "320 x 320 x 300",
+    "unit": "mm",
+    "src": "https://qidi3d.com/products/plus5",
+    "quote": "18% More Build Volume: 320×320×300 mm"
+   },
+   "footprint": null,
+   "nozzle": {
+    "value": 370,
+    "unit": "C",
+    "src": "https://qidi3d.com/products/plus5",
+    "quote": "370℃ Nozzle & 65°C Active Chamber Heating"
+   },
+   "bed": null,
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://qidi3d.com/products/plus5",
+    "quote": "PLA, PETG, ABS, ASA, TPU,"
+   },
+   "multicolor": {
+    "value": "QIDI Box (add-on or combo)",
+    "unit": "",
+    "src": "https://qidi3d.com/products/plus5",
+    "quote": "Compatible with QIDI Box(Multi-color)"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#qidi-plus5"
+  },
+  {
+   "id": "qidi-max4",
+   "brand": "QIDI",
+   "model": "Max4",
+   "asin": "B0GF87BKPD",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": null,
+   "build": {
+    "value": "390 x 390 x 340",
+    "unit": "mm",
+    "src": "https://qidi3d.com/products/max4",
+    "quote": "Print Size (W*D*H) 390*390*340 mm"
+   },
+   "footprint": {
+    "value": "558 x 578 x 612",
+    "unit": "mm",
+    "src": "https://qidi3d.com/products/max4",
+    "quote": "Printer Dimensions 558*578*612 mm"
+   },
+   "nozzle": {
+    "value": 370,
+    "unit": "C",
+    "src": "https://qidi3d.com/products/max4",
+    "quote": "Print Head Temperature ≤ 370℃"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://qidi3d.com/products/max4",
+    "quote": "Hot Bed Temperature ≤ 120℃"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://qidi3d.com/products/max4",
+    "quote": "PLA, ABS, ASA, PETG, TPU, PA, PC"
+   },
+   "multicolor": {
+    "value": "QIDI Box (add-on or combo)",
+    "unit": "",
+    "src": "https://qidi3d.com/products/max4",
+    "quote": "Multi-Color Printing Compatible with QIDI Box(Multi-color)"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#qidi-max4"
+  },
+  {
+   "id": "creality-k2-plus",
+   "brand": "Creality",
+   "model": "K2 Plus",
+   "asin": "B0F5HJMMT9",
+   "pages": [
+    "which-enclosed-3d-printers-reach-340c-for-pps-cf"
+   ],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "Active chamber heating on the K2 Pro and K2 Plus maintains a stable chamber temperature (up to 60 °C)"
+   },
+   "build": {
+    "value": "350 x 350 x 350",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "K2 Plus expands this to a massive 350 × 350 × 350 mm"
+   },
+   "footprint": {
+    "value": "495 x 515 x 640",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "495 × 515 × 640 mm"
+   },
+   "nozzle": {
+    "value": 350,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "Max Nozzle Temperature 350 °C"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "Max Heatbed Temperature 120 °C"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "PLA/PETG/PET/ABS/ASA/PLA-CF/PA-CF/PPA-CF"
+   },
+   "multicolor": {
+    "value": "CFS (combo, up to 4 units / 16 colors)",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "4 × CFS to deliver up to 16 colors"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#creality-k2-plus"
+  },
+  {
+   "id": "creality-k2",
+   "brand": "Creality",
+   "model": "K2",
+   "asin": "B0FC2CZ11V",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": null,
+   "build": {
+    "value": "260 x 260 x 260",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "K2 series starts at 260 × 260 × 260 mm"
+   },
+   "footprint": {
+    "value": "404 x 436 x 545",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "404 × 436 × 545 mm"
+   },
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "Max Nozzle Temperature 300 °C"
+   },
+   "bed": {
+    "value": 100,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "Max Heatbed Temperature 100 °C"
+   },
+   "abs": {
+    "value": "ABS listed; ASA not listed",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "PLA/PETG/PET/ABS/PLA-CF"
+   },
+   "multicolor": {
+    "value": "CFS (combo, up to 4 units / 16 colors)",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series-3d-printer",
+    "quote": "4 × CFS to deliver up to 16 colors"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#creality-k2"
+  },
+  {
+   "id": "creality-k2-pro",
+   "brand": "Creality",
+   "model": "K2 Pro",
+   "asin": "B0FDG38DSW",
+   "pages": [],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series",
+    "quote": "Active chamber heating on the K2 Pro and K2 Plus maintains a stable chamber temperature (up to 60 °C)"
+   },
+   "build": {
+    "value": "300 x 300 x 300",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-series",
+    "quote": "300 × 300 × 300 mm"
+   },
+   "footprint": {
+    "value": "445 x 477 x 573",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-series",
+    "quote": "445 × 477 × 573 mm"
+   },
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-series",
+    "quote": "Max Nozzle Temperature: 300 °C"
+   },
+   "bed": {
+    "value": 110,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-series",
+    "quote": "Max Heatbed Temperature: 110 °C"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series",
+    "quote": "PLA/PETG/PET/ABS/ASA/PLA-CF/PA-CF/PPA-CF"
+   },
+   "multicolor": {
+    "value": "CFS (combo, up to 4 units / 16 colors)",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-series",
+    "quote": "4 × CFS to deliver up to 16 colors"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#creality-k2-pro"
+  },
+  {
+   "id": "creality-k2-se",
+   "brand": "Creality",
+   "model": "K2 SE",
+   "asin": "B0H1VM5GKZ",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": null,
+   "build": {
+    "value": "220 x 215 x 245",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-se",
+    "quote": "220 × 215 × 245 mm"
+   },
+   "footprint": {
+    "value": "355 x 355 x 715",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/k2-se",
+    "quote": "355 × 355 × 715 mm"
+   },
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-se",
+    "quote": "≤ 300 °C"
+   },
+   "bed": {
+    "value": 100,
+    "unit": "C",
+    "src": "https://www.creality.com/products/k2-se",
+    "quote": "≤ 100 °C"
+   },
+   "abs": {
+    "value": "ABS not listed",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-se",
+    "quote": "PLA/PETG/PLA-CF"
+   },
+   "multicolor": {
+    "value": "CFS, 4 colors built in (4C variant)",
+    "unit": "",
+    "src": "https://www.creality.com/products/k2-se",
+    "quote": "4 Colors Built-in"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#creality-k2-se"
+  },
+  {
+   "id": "creality-k1-max",
+   "brand": "Creality",
+   "model": "K1 Max",
+   "asin": "B0GGRQNL96",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": false,
+   "enclosed": null,
+   "build": {
+    "value": "300 x 300 x 300",
+    "unit": "mm",
+    "src": "https://www.creality.com/products/creality-k1-max-3d-printer",
+    "quote": "K1 Max boasts a 300x300x300mm large build volume"
+   },
+   "footprint": null,
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://www.creality.com/products/creality-k1-max-3d-printer",
+    "quote": "steel nozzle, working well in up to 300℃."
+   },
+   "bed": null,
+   "abs": null,
+   "multicolor": null,
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#creality-k1-max"
+  },
+  {
+   "id": "creality-ender-3-v3-plus",
+   "brand": "Creality",
+   "model": "Ender-3 V3 Plus",
+   "asin": "B0D1YDM3RM",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": false,
+   "enclosed": null,
+   "build": {
+    "value": "300 x 300 x 330",
+    "unit": "mm",
+    "src": "https://store.creality.com/products/ender-3-v3-plus-3d-printer",
+    "quote": "Plus Print Size: 300*300*330mm Build Volume"
+   },
+   "footprint": null,
+   "nozzle": null,
+   "bed": null,
+   "abs": null,
+   "multicolor": null,
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#creality-ender-3-v3-plus"
+  },
+  {
+   "id": "elegoo-centauri-carbon-2",
+   "brand": "ELEGOO",
+   "model": "Centauri Carbon 2",
+   "asin": "B0G4TPZPZM",
+   "pages": [
+    "which-enclosed-3d-printers-reach-340c-for-pps-cf"
+   ],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://www.elegoo.com/products/centauri-carbon-2",
+    "quote": "superior cooling within a fully enclosed chamber"
+   },
+   "build": {
+    "value": "256 x 256 x 256",
+    "unit": "mm",
+    "src": "https://www.elegoo.com/products/centauri-carbon-2",
+    "quote": "Build Volume 256 × 256 × 256 mm"
+   },
+   "footprint": null,
+   "nozzle": {
+    "value": 350,
+    "unit": "C",
+    "src": "https://us.elegoo.com/products/centauri-carbon-2-combo",
+    "quote": "A 350°C hardened steel nozzle maintains superior heat resistance"
+   },
+   "bed": {
+    "value": 110,
+    "unit": "C",
+    "src": "https://us.elegoo.com/products/centauri-carbon-2-combo",
+    "quote": "110 °C Heated Bed"
+   },
+   "abs": null,
+   "multicolor": {
+    "value": "Multi-material (per the maker's product title)",
+    "unit": "",
+    "src": "https://www.elegoo.com/products/centauri-carbon-2",
+    "quote": "CoreXY Multi-Material 3D Printer"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#elegoo-centauri-carbon-2"
+  },
+  {
+   "id": "elegoo-centauri-2",
+   "brand": "ELEGOO",
+   "model": "Centauri 2",
+   "asin": "B0GZYZY956",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": null,
+   "build": {
+    "value": "256 x 256 x 256",
+    "unit": "mm",
+    "src": "https://www.elegoo.com/products/centauri-2",
+    "quote": "Build Volume 256 × 256 × 256 mm"
+   },
+   "footprint": null,
+   "nozzle": {
+    "value": 350,
+    "unit": "C",
+    "src": "https://www.elegoo.com/products/centauri-2",
+    "quote": "350 °C Nozzle"
+   },
+   "bed": null,
+   "abs": null,
+   "multicolor": {
+    "value": "CANVAS 4-color (sold separately)",
+    "unit": "",
+    "src": "https://www.elegoo.com/products/centauri-2",
+    "quote": "4-Color Printing with CANVAS"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#elegoo-centauri-2"
+  },
+  {
+   "id": "anycubic-kobra-s1",
+   "brand": "Anycubic",
+   "model": "Kobra S1",
+   "asin": "B0DBDSKF4M",
+   "pages": [],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "Fully-Enclosed CoreXY Construction with 250*250*250mm Build Volume"
+   },
+   "build": {
+    "value": "250 x 250 x 250",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "Fully-Enclosed CoreXY Construction with 250*250*250mm Build Volume"
+   },
+   "footprint": {
+    "value": "400 x 410 x 490",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "Kobra S1: 400*410*490mm³; ACE 2 Pro: 368*291.5*236.5mm"
+   },
+   "nozzle": {
+    "value": 320,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "Max Temperature 320°C; Diameter Standard 0.4 mm, Expandable to 0.25 / 0.6 / 0.8 mm"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "Max Temperature 120°C, Material PEI Spring Steel Build Plate"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "It is perfect compatibility with PLA, PETG, TPU (95A), ABS, and ASA."
+   },
+   "multicolor": {
+    "value": "ACE 2 Pro (combo or add-on)",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "Base 4 colors, expandable to 16 colors"
+   },
+   "noise": {
+    "value": "46 or less (standard); 44 or less (quiet)",
+    "unit": "dB",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "≤46dB (Standard mode); ≤44dB (Quiet mode)"
+   },
+   "local": {
+    "value": "LAN mode supported via Anycubic Slicer Next",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-ace-2-pro-combo-3d-printer",
+    "quote": "it supports local area network mode to ensure privacy and security."
+   },
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#anycubic-kobra-s1"
+  },
+  {
+   "id": "anycubic-kobra-x",
+   "brand": "Anycubic",
+   "model": "Kobra X",
+   "asin": "B0GQGN9J44",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": null,
+   "build": {
+    "value": "260 x 260 x 260",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-x",
+    "quote": "260*260*260 mm³ Print Volume"
+   },
+   "footprint": {
+    "value": "455.4 x 445.3 x 461.3",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-x",
+    "quote": "The dimension of the Kobra X is: 455.4 x 445.3 x 461.3 mm³;"
+   },
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-x",
+    "quote": "Max Temperature 300°C; Diameter Standard 0.4 mm, Expandable to 0.25 / 0.6 / 0.8 mm"
+   },
+   "bed": {
+    "value": 100,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-x",
+    "quote": "Max Temperature 100°C, Material PEI Spring Steel Build Plate"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-x",
+    "quote": "A: Single material printing: PLA, PETG, TPU(95A/64D/68D), PVA, ABS;"
+   },
+   "multicolor": {
+    "value": "4-color built in (ACE GEN 2), expandable to 19 with ACE 2 Pro",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-x",
+    "quote": "Native 4-color | Expandable to 19"
+   },
+   "noise": {
+    "value": "48 or less, at 1 meter",
+    "unit": "dB",
+    "src": "https://store.anycubic.com/products/kobra-x",
+    "quote": "The noise level data above was measured by Anycubic Lab at 1 meter in front of the printer."
+   },
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#anycubic-kobra-x"
+  },
+  {
+   "id": "anycubic-kobra-s1-max",
+   "brand": "Anycubic",
+   "model": "Kobra S1 Max",
+   "asin": "B0GSMWMS8R",
+   "pages": [
+    "which-enclosed-3d-printers-reach-340c-for-pps-cf"
+   ],
+   "enclosedYes": true,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "yes",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "Fully-Enclosed CoreXY System"
+   },
+   "build": {
+    "value": "350 x 350 x 350",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "350×350×350mm³ Print Volume"
+   },
+   "footprint": {
+    "value": "502.7 x 483 x 584",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "502.7 × 483 × 584 mm³"
+   },
+   "nozzle": {
+    "value": 350,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "Max Temperature 350°C; Diameter Standard 0.4 mm, Expandable to 0.25 / 0.6 / 0.8 mm"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "Max Temperature 120°C, Material PEI Spring Steel Build Plate"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "PLA, PETG, PET, PLA-CF, PETG-CF, PVA, ABS, ASA, PC, PA, PA6-CF, PC-CF/GF, PET-CF"
+   },
+   "multicolor": {
+    "value": "ACE 2 Pro (combo or add-on)",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "Start with one ACE 2 Pro for 4-color printing. By combining four of them to achieve 16-color printing."
+   },
+   "noise": {
+    "value": "48 or less (standard); 45 or less (quiet)",
+    "unit": "dB",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "≤48dB (Standard mode); ≤45dB (Quiet mode)"
+   },
+   "local": {
+    "value": "LAN mode",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-s1-max",
+    "quote": "Seamless switching between IoT cloud platform and LAN modes with dual-layer security to safeguard your data privacy."
+   },
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#anycubic-kobra-s1-max"
+  },
+  {
+   "id": "anycubic-kobra-3-max-v2",
+   "brand": "Anycubic",
+   "model": "Kobra 3 Max V2",
+   "asin": "B0H6ZWK4SQ",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": null,
+   "build": {
+    "value": "420 x 420 x 500",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+    "quote": "420 × 420 × 500 mm³ Print Volume"
+   },
+   "footprint": {
+    "value": "706 x 640 x 753",
+    "unit": "mm",
+    "src": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+    "quote": "Kobra 3 Max V2: 706 × 640 × 753 mm³"
+   },
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+    "quote": "Max Temperature 300 °C, diameter standard 0.4 mm (optional: 0.25 mm / 0.6 mm / 0.8 mm)"
+   },
+   "bed": {
+    "value": 90,
+    "unit": "C",
+    "src": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+    "quote": "Max Temperature 90 °C, Material PEI spring steel build plate"
+   },
+   "abs": {
+    "value": "ABS not listed",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+    "quote": "PLA, PETG, TPU (TPU 95A is not compatible with the ACE 2 Pro)"
+   },
+   "multicolor": {
+    "value": "ACE 2 Pro (combo or add-on)",
+    "unit": "",
+    "src": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+    "quote": "[1] Multicolor printing requires using the ACE 2 Pro in combination."
+   },
+   "noise": {
+    "value": "60 or less (standard)",
+    "unit": "dB",
+    "src": "https://store.anycubic.com/products/kobra-3-max-v2-3d-printer",
+    "quote": "≤60 dB (standard mode)"
+   },
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#anycubic-kobra-3-max-v2"
+  },
+  {
+   "id": "snapmaker-u1",
+   "brand": "Snapmaker",
+   "model": "U1",
+   "asin": "B0GYP89RTN",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "no; maker sells an enclosure kit",
+    "unit": "",
+    "src": "https://www.snapmaker.com/snapmaker-u1",
+    "quote": "The optional U1 Top Cover creates a stable, enclosed environment for reliable printing with more materials."
+   },
+   "build": {
+    "value": "270 x 270 x 270",
+    "unit": "mm",
+    "src": "https://www.snapmaker.com/snapmaker-u1/specs",
+    "quote": "Build Volume 270mm × 270mm × 270mm"
+   },
+   "footprint": {
+    "value": "584 x 499 x 730",
+    "unit": "mm",
+    "src": "https://www.snapmaker.com/snapmaker-u1/specs",
+    "quote": "Dimensions 584mm × 499mm × 730mm"
+   },
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://www.snapmaker.com/snapmaker-u1/specs",
+    "quote": "Max Nozzle Temperature 300°C"
+   },
+   "bed": {
+    "value": 100,
+    "unit": "C",
+    "src": "https://www.snapmaker.com/snapmaker-u1/specs",
+    "quote": "Max Heated Bed Temperature 100°C"
+   },
+   "abs": {
+    "value": "ABS and ASA listed (with optional top cover)",
+    "unit": "",
+    "src": "https://www.snapmaker.com/snapmaker-u1/specs",
+    "quote": "With Optional Top Cover PLA, PETG, TPU, PVA, PET, ABS, ASA, PA, PC"
+   },
+   "multicolor": {
+    "value": "4-toolhead built in",
+    "unit": "",
+    "src": "https://www.snapmaker.com/snapmaker-u1",
+    "quote": "Four independent, preheated toolheads let U1 switch colors and materials in just 5 seconds"
+   },
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#snapmaker-u1"
+  },
+  {
+   "id": "flashforge-creator-5",
+   "brand": "Flashforge",
+   "model": "Creator 5",
+   "asin": "B0GST9NRL4",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": true,
+   "enclosed": {
+    "value": "no",
+    "unit": "",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "Structure Open Frame Design"
+   },
+   "build": {
+    "value": "256 x 256 x 256",
+    "unit": "mm",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "Build Volume 256 × 256 × 256 mm"
+   },
+   "footprint": {
+    "value": "436 x 432 x 480",
+    "unit": "mm",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "436 × 432 × 480 mm（without filament tube and filament holders）"
+   },
+   "nozzle": {
+    "value": 320,
+    "unit": "C",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "Max Extruder Temp 320 °C"
+   },
+   "bed": {
+    "value": 120,
+    "unit": "C",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "Max Bed Temp Max. 120 °C"
+   },
+   "abs": {
+    "value": "ABS and ASA listed only with enclosure",
+    "unit": "",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "Supported Filaments with Enclosure ABS、ASA、HIPS、ABS-GF"
+   },
+   "multicolor": {
+    "value": "4-toolhead built in",
+    "unit": "",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "Extruder Quantity 4 Independent Toolheads"
+   },
+   "noise": {
+    "value": "below 55 dB in silent mode",
+    "unit": "dB",
+    "src": "https://www.flashforge.com/products/flashforge-creator-5",
+    "quote": "In silent mode, the noise level can be controlled below 55 dB."
+   },
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#flashforge-creator-5"
+  },
+  {
+   "id": "sovol-sv08-max",
+   "brand": "Sovol",
+   "model": "SV08 Max",
+   "asin": "B0FK9NR69S",
+   "pages": [],
+   "enclosedYes": false,
+   "multicolorYes": false,
+   "enclosed": {
+    "value": "no; maker sells an enclosure kit",
+    "unit": "",
+    "src": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+    "quote": "Build Volume: 500×500×500 mm³ (500*500*450 mm³ with enclosure kit)"
+   },
+   "build": {
+    "value": "500 x 500 x 500",
+    "unit": "mm",
+    "src": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+    "quote": "Build Volume(W*D*H) 500×500×500mm³"
+   },
+   "footprint": {
+    "value": "700 x 710 x 750",
+    "unit": "mm",
+    "src": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+    "quote": "Printer Size 700×710×750mm(excluding spool holder)"
+   },
+   "nozzle": {
+    "value": 300,
+    "unit": "C",
+    "src": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+    "quote": "Nozzle Temperature: ≤300℃ (572℉)"
+   },
+   "bed": {
+    "value": 100,
+    "unit": "C",
+    "src": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+    "quote": "Hot bed Temperature: ≤100℃ (212℉)"
+   },
+   "abs": {
+    "value": "ABS and ASA listed",
+    "unit": "",
+    "src": "https://www.sovol3d.com/products/sovol-sv08-max-3d-printer",
+    "quote": "PLA/TPU/PETG/ABS/ASA/PA/PC/PLA-CF/PETG-CF/HP-PLA"
+   },
+   "multicolor": null,
+   "noise": null,
+   "local": null,
+   "url": "https://firstprintcheck.com/tools/first-printer-picker/#sovol-sv08-max"
   }
  ]
 }
