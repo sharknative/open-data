@@ -67,6 +67,43 @@
     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
     "q": "“the litter box will not be cleaned automatically in this mode”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 14,
+     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
+     "q": "“Waste Bin Capacity 11.23L (Up to 14 Days)”"
+    },
+    "drawer_l": {
+     "v": 11.23,
+     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
+     "q": "“Waste Bin Capacity 11.23L (Up to 14 Days)”"
+    },
+    "unit_d_in": {
+     "v": 19.69,
+     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
+     "q": "“Product Dimensions: 22.83\" W x 19.69\" D x 26.83\" H”"
+    },
+    "unit_h_in": {
+     "v": 26.83,
+     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
+     "q": "“Product Dimensions: 22.83\" W x 19.69\" D x 26.83\" H”"
+    },
+    "unit_w_in": {
+     "v": 22.83,
+     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
+     "q": "“Product Dimensions: 22.83\" W x 19.69\" D x 26.83\" H”"
+    },
+    "wmax_lb": {
+     "v": 33,
+     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
+     "q": "“Spacious open top design for cats from 2.2 lbs to 33 lbs”"
+    },
+    "wmin_lb": {
+     "v": 2.2,
+     "url": "https://neakasa.com/products/neakasa-m1-cat-litter-box",
+     "q": "“Spacious open top design for cats from 2.2 lbs to 33 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-m1plus"
   },
   {
@@ -136,6 +173,48 @@
     "url": "https://www.litter-robot.com/litter-robot-4.html",
     "q": "“you'll have access to a 7-day look at your cats”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 8,
+     "url": "https://www.litter-robot.com/litter-robot-4.html",
+     "q": "“empty the Litter-Robot 4 waste drawer as low as once every 8 days”"
+    },
+    "entry_w_in": {
+     "v": 15.75,
+     "url": "https://www.litter-robot.com/eu/faq.html",
+     "q": "“Entryway: 15.75\"H x 15.75\"W”"
+    },
+    "ghz5": {
+     "v": 0,
+     "url": "https://www.litter-robot.com/litter-robot-4.html",
+     "q": "“5 GHz band not supported”"
+    },
+    "unit_d_in": {
+     "v": 27,
+     "url": "https://www.litter-robot.com/eu/faq.html",
+     "q": "“Height: 29.5\" (74.9cm) Width: 22\" (55.8cm) Depth: 27\" (68.6cm)”"
+    },
+    "unit_h_in": {
+     "v": 29.5,
+     "url": "https://www.litter-robot.com/eu/faq.html",
+     "q": "“Height: 29.5\" (74.9cm) Width: 22\" (55.8cm) Depth: 27\" (68.6cm)”"
+    },
+    "unit_w_in": {
+     "v": 22,
+     "url": "https://www.litter-robot.com/eu/faq.html",
+     "q": "“Height: 29.5\" (74.9cm) Width: 22\" (55.8cm) Depth: 27\" (68.6cm)”"
+    },
+    "wmax_lb": {
+     "v": 25,
+     "url": "https://www.litter-robot.com/litter-robot-4.html",
+     "q": "“Litter-Robot 4 is suitable for cats that weigh 3-25 lbs”"
+    },
+    "wmin_lb": {
+     "v": 3,
+     "url": "https://www.litter-robot.com/litter-robot-4.html",
+     "q": "“Litter-Robot 4 is suitable for cats that weigh 3-25 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-lr4"
   },
   {
@@ -191,6 +270,23 @@
     "t": "PetSafe's manual warns that pine or tofu pellet litter can fail to work in it.",
     "url": "https://cdn.sanity.io/files/d075r9p6/production/eb94df77ef65dca47b79dec2111de7c5ef8c7644.pdf",
     "q": "“litter with larger pellets, such as pine or tofu litter, may not be compatible”"
+   },
+   "dims": {
+    "drawer_days": {
+     "v": 14,
+     "url": "https://www.petsafe.com/p/scoopfree-opensky-self-cleaning-litter-box/ZAL00-18120/",
+     "q": "“8.5 L waste drawer capacity stores up to two weeks of clumps for one cat”"
+    },
+    "drawer_l": {
+     "v": 8.5,
+     "url": "https://www.petsafe.com/p/scoopfree-opensky-self-cleaning-litter-box/ZAL00-18120/",
+     "q": "“8.5 L waste drawer capacity stores up to two weeks of clumps for one cat”"
+    },
+    "wmax_lb": {
+     "v": 33,
+     "url": "https://www.petsafe.com/p/scoopfree-opensky-self-cleaning-litter-box/ZAL00-18120/",
+     "q": "“accommodating cats up to 33 lbs”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-opensky"
   },
@@ -261,6 +357,33 @@
     "url": "https://www.litter-robot.com/litter-robot-5.html",
     "q": "“visual cat recognition requires Whisker+ membership”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 10,
+     "url": "https://www.litter-robot.com/litter-robot-5.html",
+     "q": "“go up to 10 days between emptying the waste drawer in a one-cat household”"
+    },
+    "entry_w_in": {
+     "v": 15.75,
+     "url": "https://www.litter-robot.com/litter-robot-5.html",
+     "q": "“an entryway width of 15.75”"
+    },
+    "ghz5": {
+     "v": 0,
+     "url": "https://www.litter-robot.com/litter-robot-5.html",
+     "q": "“5 GHz band not supported”"
+    },
+    "wmax_lb": {
+     "v": 30,
+     "url": "https://www.litter-robot.com/litter-robot-5.html",
+     "q": "“Litter-Robot 5 is suitable for cats that weigh 3-30 lbs”"
+    },
+    "wmin_lb": {
+     "v": 3,
+     "url": "https://www.litter-robot.com/litter-robot-5.html",
+     "q": "“Litter-Robot 5 is suitable for cats that weigh 3-30 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-lr5"
   },
   {
@@ -330,6 +453,33 @@
     "url": "https://www.litter-robot.com/litter-robot-evo.html",
     "q": "“If you have an especially large or tall cat, consider Litter-Robot 5 or Litter-Robot 4”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 7,
+     "url": "https://www.litter-robot.com/litter-robot-evo.html",
+     "q": "“go up to 7 days between emptying the waste drawer for a one-cat household”"
+    },
+    "entry_w_in": {
+     "v": 14.85,
+     "url": "https://www.litter-robot.com/litter-robot-evo.html",
+     "q": "“an entryway width of 14.85”"
+    },
+    "ghz5": {
+     "v": 0,
+     "url": "https://www.litter-robot.com/litter-robot-evo.html",
+     "q": "“5 GHz band not supported”"
+    },
+    "wmax_lb": {
+     "v": 19,
+     "url": "https://www.litter-robot.com/litter-robot-evo.html",
+     "q": "“Litter-Robot EVO is suitable for cats that weigh 3-19 lbs”"
+    },
+    "wmin_lb": {
+     "v": 3,
+     "url": "https://www.litter-robot.com/litter-robot-evo.html",
+     "q": "“Litter-Robot EVO is suitable for cats that weigh 3-19 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-lr-evo"
   },
   {
@@ -390,6 +540,28 @@
     "url": "https://neakasa.com/products/m1-lite-self-cleaning-cat-litter-box",
     "q": "“waste bag 1 roll (15 pcs) value $10”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 14,
+     "url": "https://neakasa.com/products/m1-lite-self-cleaning-cat-litter-box",
+     "q": "“waste bin capacity 11.23L 14 days free scooping”"
+    },
+    "drawer_l": {
+     "v": 11.23,
+     "url": "https://neakasa.com/products/m1-lite-self-cleaning-cat-litter-box",
+     "q": "“waste bin capacity 11.23L 14 days free scooping”"
+    },
+    "wmax_lb": {
+     "v": 33,
+     "url": "https://neakasa.com/products/m1-lite-self-cleaning-cat-litter-box",
+     "q": "“fits most cats from small kittens around 2.2 lbs to larger breeds up to around 33 lbs”"
+    },
+    "wmin_lb": {
+     "v": 2.2,
+     "url": "https://neakasa.com/products/m1-lite-self-cleaning-cat-litter-box",
+     "q": "“fits most cats from small kittens around 2.2 lbs to larger breeds up to around 33 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-m1lite"
   },
   {
@@ -441,6 +613,23 @@
     "t": "The product page says up to 2 weeks between emptying; PetSafe's own user guide says about once a week for one cat.",
     "url": "https://cdn.sanity.io/files/d075r9p6/production/cf8710e7a43fdf462cbeb47ef6f07a74f41778c8.pdf",
     "q": "“empty the waste drawer about once a week for one cat, twice a week for two cats”"
+   },
+   "dims": {
+    "drawer_days": {
+     "v": 14,
+     "url": "https://www.petsafe.com/p/scoopfree-smartspin-self-cleaning-litter-box/PAL00-17985/",
+     "q": "“6 liter waste drawer holds up to 2 weeks of clumps and waste”"
+    },
+    "drawer_l": {
+     "v": 6,
+     "url": "https://www.petsafe.com/p/scoopfree-smartspin-self-cleaning-litter-box/PAL00-17985/",
+     "q": "“6 liter waste drawer holds up to 2 weeks of clumps and waste”"
+    },
+    "wmax_lb": {
+     "v": 25,
+     "url": "https://www.petsafe.com/p/scoopfree-smartspin-self-cleaning-litter-box/PAL00-17985/",
+     "q": "“just 12 in from the ground with a cozy design for cats up to 25 lb”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-smartspin"
   },
@@ -497,6 +686,18 @@
     "t": "No camera: PETKIT's own guide says it does not include visual image capture.",
     "url": "https://www.petkit.com/blogs/blog/2026-petkit-best-automatic-litter-boxes-ultimate-buying-guide",
     "q": "“but does not include visual image capture”"
+   },
+   "dims": {
+    "wmax_lb": {
+     "v": 22,
+     "url": "https://www.petkit.com/blogs/blog/2026-petkit-best-automatic-litter-boxes-ultimate-buying-guide",
+     "q": "“cat weight limit over 3.3 lbs (1.5 kg) 3.3 lbs (1.5 kg) to 22 lbs (10 kg) 3.3 lbs (1.5 kg) to 22 lbs (10 kg) 3.3 lbs (1.5 kg) to 22 lbs (10 kg)”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://www.petkit.com/blogs/blog/2026-petkit-best-automatic-litter-boxes-ultimate-buying-guide",
+     "q": "“cat weight limit over 3.3 lbs (1.5 kg) 3.3 lbs (1.5 kg) to 22 lbs (10 kg) 3.3 lbs (1.5 kg) to 22 lbs (10 kg) 3.3 lbs (1.5 kg) to 22 lbs (10 kg)”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-puramax2"
   },
@@ -570,6 +771,48 @@
     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
     "q": "“upgrade to PETKIT Care+ for 30-day video history”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 17,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“with its 8L waste bin and contactless drawstring waste packing, Purobot Max Pro 2 can provide up to 17 days without scooping for a single cat”"
+    },
+    "drawer_l": {
+     "v": 8,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“with its 8L waste bin and contactless drawstring waste packing, Purobot Max Pro 2 can provide up to 17 days without scooping for a single cat”"
+    },
+    "ghz5": {
+     "v": 1,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“supports both 2.4 GHz and 5 GHz Wi-Fi connections”"
+    },
+    "unit_d_in": {
+     "v": 21.18,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“Dimensions (W*D*H): 25.86*21.18*23.74 in”"
+    },
+    "unit_h_in": {
+     "v": 23.74,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“Dimensions (W*D*H): 25.86*21.18*23.74 in”"
+    },
+    "unit_w_in": {
+     "v": 25.86,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“Dimensions (W*D*H): 25.86*21.18*23.74 in”"
+    },
+    "wmax_lb": {
+     "v": 22,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“Cat Weight Limit: 3.3 - 22 lbs (1.5-10 kg)”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://www.petkit.com/products/purobot-max-pro-2-automatic-cat-litter-box-with-ai-camera",
+     "q": "“Cat Weight Limit: 3.3 - 22 lbs (1.5-10 kg)”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-maxpro2"
   },
   {
@@ -638,6 +881,48 @@
     "url": "https://www.petkit.com/products/purobot-ultra",
     "q": "“the packing module is engineered to lift up during operation”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 20,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“the 10L extra large waste bin supports up to 20 days without scooping for one cat”"
+    },
+    "drawer_l": {
+     "v": 10,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“the 10L extra large waste bin supports up to 20 days without scooping for one cat”"
+    },
+    "ghz5": {
+     "v": 1,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“App Connection: 2.4 / 5GHz Wi-Fi”"
+    },
+    "unit_d_in": {
+     "v": 32.2,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“Dimensions (W*D*H): 20.94*32.20*24.09 in”"
+    },
+    "unit_h_in": {
+     "v": 24.09,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“Dimensions (W*D*H): 20.94*32.20*24.09 in”"
+    },
+    "unit_w_in": {
+     "v": 20.94,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“Dimensions (W*D*H): 20.94*32.20*24.09 in”"
+    },
+    "wmax_lb": {
+     "v": 22,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“Cat Weight Limit: 3.3 - 22 lbs (1.5-10 kg)”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://www.petkit.com/products/purobot-ultra",
+     "q": "“Cat Weight Limit: 3.3 - 22 lbs (1.5-10 kg)”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-ultra"
   },
   {
@@ -697,6 +982,28 @@
     "t": "homerunPET publishes no entry size or interior height in numbers, only that a cat can stand and turn.",
     "url": "https://homerunpet.com/products/cs106-self-cleaning-litter-box",
     "q": "“Go tall: Allows your cat to stand and turn without feeling cramped”"
+   },
+   "dims": {
+    "drawer_days": {
+     "v": 20,
+     "url": "https://homerunpet.com/products/cs106-self-cleaning-litter-box",
+     "q": "“12L waste bin for up to 20 hands-free days”"
+    },
+    "drawer_l": {
+     "v": 12,
+     "url": "https://homerunpet.com/products/cs106-self-cleaning-litter-box",
+     "q": "“12L waste bin for up to 20 hands-free days”"
+    },
+    "offline_ok": {
+     "v": 1,
+     "url": "https://homerunpet.com/products/cs106-self-cleaning-litter-box",
+     "q": "“doesn't require Wi-Fi or an app to work”"
+    },
+    "wmax_lb": {
+     "v": 25,
+     "url": "https://homerunpet.com/products/cs106-self-cleaning-litter-box",
+     "q": "“106L dome for cats up to 25 lbs”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-cs106"
   },
@@ -766,6 +1073,33 @@
     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scooper-open-x-single-cat",
     "q": "“This Scooper version is designed for single-cat households only”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 15,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scooper-open-x-single-cat",
+     "q": "“a spacious 12L waste drawer means one cat can use it for up to 15 days”"
+    },
+    "drawer_l": {
+     "v": 12,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scooper-open-x-single-cat",
+     "q": "“a spacious 12L waste drawer means one cat can use it for up to 15 days”"
+    },
+    "ghz5": {
+     "v": 1,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scooper-open-x-single-cat",
+     "q": "“Dual-band support for both 2.4GHz & 5GHz WiFi”"
+    },
+    "unit_h_in": {
+     "v": 27.5,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scooper-open-x-single-cat",
+     "q": "“Product Dimensions (L×W×H): 25.6\" × 23.6\" × 27.5\"”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scooper-open-x-single-cat",
+     "q": "“6 months+ 3.3 lbs+”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-openx"
   },
   {
@@ -834,6 +1168,23 @@
     "url": "https://petsnowy.com/pages/consumables-guide",
     "q": "“may not be within official performance guarantee scope”"
    },
+   "dims": {
+    "drawer_l": {
+     "v": 10,
+     "url": "https://shop.petsnowy.com/products/snow-self-cleaning-litter-box",
+     "q": "“Waste Drawer Volume 2.6 gal (10L)”"
+    },
+    "wmax_lb": {
+     "v": 20,
+     "url": "https://shop.petsnowy.com/products/snow-self-cleaning-litter-box",
+     "q": "“Recommended Cat Weight 3.3-20 lbs”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://shop.petsnowy.com/products/snow-self-cleaning-litter-box",
+     "q": "“Recommended Cat Weight 3.3-20 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-snowplus"
   },
   {
@@ -873,7 +1224,7 @@
     "src": [
      {
       "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-6-pack/PAC00-14377/",
-      "q": "“Fresh Crystal 6 Pack 35% off first autoship 139.99”"
+      "q": "“Fresh Crystal 6-Pack 50% Off First Autoship $139.99”"
      },
      {
       "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-1-pack/PAC00-14229/",
@@ -929,7 +1280,7 @@
     "src": [
      {
       "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-6-pack/PAC00-14377/",
-      "q": "“Fresh Crystal 6 Pack 35% off first autoship 139.99”"
+      "q": "“Fresh Crystal 6-Pack 50% Off First Autoship $139.99”"
      },
      {
       "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-1-pack/PAC00-14229/",
@@ -945,6 +1296,13 @@
     "t": "Rated only for cats up to 15 lb, the lowest limit in this table.",
     "url": "https://www.petsafe.com/p/scoopfree-classic-self-cleaning-litter-box/PAL00-17296/",
     "q": "“designed for cats up to 15 pounds”"
+   },
+   "dims": {
+    "wmax_lb": {
+     "v": 15,
+     "url": "https://www.petsafe.com/p/scoopfree-classic-self-cleaning-litter-box/PAL00-17296/",
+     "q": "“designed for cats up to 15 pounds”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-crystal-classic"
   },
@@ -1014,6 +1372,23 @@
     "url": "https://cumrige.com/products/cumrige-self-cleaning-litter-box-m2",
     "q": "“a model with a more spacious interior or an open-top design may be a better choice”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 14,
+     "url": "https://cumrige.com/products/cumrige-self-cleaning-litter-box-m2",
+     "q": "“the M2 waste drawer can typically hold waste for approximately 14 days under normal use”"
+    },
+    "entry_w_in": {
+     "v": 9.84,
+     "url": "https://cumrige.com/products/cumrige-self-cleaning-litter-box-m2",
+     "q": "“the M2 entrance is approximately 9.84 inches (25 cm) wide”"
+    },
+    "wmax_lb": {
+     "v": 16.5,
+     "url": "https://cumrige.com/products/cumrige-self-cleaning-litter-box-m2",
+     "q": "“best suited for cats weighing up to approximately 16.5 lbs (7.5 kg)”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-cumrige-m2"
   },
   {
@@ -1074,6 +1449,38 @@
     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
     "q": "“For one cat, check and empty the waste bin every 7–10 days below 30°C (86°F), or every 3–5 days above 30°C (86°F).”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 15,
+     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
+     "q": "“The 10 L bin offers up to approximately 15 days of capacity for one cat under suitable conditions.”"
+    },
+    "drawer_l": {
+     "v": 10,
+     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
+     "q": "“The 10 L bin offers up to approximately 15 days of capacity for one cat under suitable conditions.”"
+    },
+    "offline_ok": {
+     "v": 1,
+     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
+     "q": "“Three physical buttons. No app or Wi-Fi.”"
+    },
+    "unit_d_in": {
+     "v": 16.33,
+     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
+     "q": "“Dimensions 24 H × 21.25 W × 16.33 D”"
+    },
+    "unit_h_in": {
+     "v": 24,
+     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
+     "q": "“Dimensions 24 H × 21.25 W × 16.33 D”"
+    },
+    "unit_w_in": {
+     "v": 21.25,
+     "url": "https://petpivot.com/products/autoscooper-11-cat-litter-box-gray",
+     "q": "“Dimensions 24 H × 21.25 W × 16.33 D”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-petpivot-as11"
   },
   {
@@ -1085,20 +1492,20 @@
    "maker": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
    "wmax": 22,
    "entry": {
-    "v": "6.8 in step-in height (width not published)",
+    "v": "6.1 in step-in height (width not published)",
     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
-    "q": "“The 6.8-inch ultra-low entrance is friendly for short-legged, overweight, and senior cats”"
+    "q": "“Entrance Height 6.1in”"
    },
    "height": null,
    "weight": {
     "v": "3.3-22 lb",
     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
-    "q": "“suitable for all kinds of cats weighing 3.3 to 22 pounds”"
+    "q": "“intended for cats over 4 months old weighing approximately 3.3 to 22 lbs”"
    },
    "footprint": {
-    "v": "19.3 x 19.3 x 21.45 in",
+    "v": "19.3 x 19.3 x 21.45 in (L x W x H)",
     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
-    "q": "“19.3 x 19.3 x 21.45 inches”"
+    "q": "“LxWxH 19.3\" x 19.3\" x 21.45\"”"
    },
    "drawer": {
     "v": "3.6 L (days not published)",
@@ -1106,9 +1513,9 @@
     "q": "“the SC02 has a 3.6L waste bin and 51.7L toileting space”"
    },
    "app": {
-    "v": "AIRPET app, 2.4 GHz Wi-Fi only",
+    "v": "App controls (maker names no Wi-Fi band)",
     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
-    "q": "“supports 2.4GHz Wi-Fi only with the AIRPET app”"
+    "q": "“automatic litter box with app controls”"
    },
    "refill": {
     "need": "maker refill",
@@ -1133,6 +1540,28 @@
     "t": "Sold on a 75L figure, but Meowant's own FAQ gives 51.7L of toilet space and a 3.6L bin.",
     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
     "q": "“the SC02 has a 3.6L waste bin and 51.7L toileting space”"
+   },
+   "dims": {
+    "drawer_l": {
+     "v": 3.6,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
+     "q": "“the SC02 has a 3.6L waste bin and 51.7L toileting space”"
+    },
+    "step_in_in": {
+     "v": 6.1,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
+     "q": "“Entrance Height 6.1in”"
+    },
+    "unit_h_in": {
+     "v": 21.45,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
+     "q": "“LxWxH 19.3\" x 19.3\" x 21.45\"”"
+    },
+    "wmax_lb": {
+     "v": 22,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc02",
+     "q": "“intended for cats over 4 months old weighing approximately 3.3 to 22 lbs”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc02"
   },
@@ -1201,6 +1630,33 @@
     "t": "Rated for cats up to 22 lb only; PETKIT tells owners of long or wide cats to check the entry size first.",
     "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
     "q": "“Check the entry dimensions to guarantee a comfortable fit for your cat.”"
+   },
+   "dims": {
+    "drawer_days": {
+     "v": 15,
+     "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+     "q": "“The 7L waste bin gives you up to 15 days hands-free in a single-cat home.”"
+    },
+    "drawer_l": {
+     "v": 7,
+     "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+     "q": "“The 7L waste bin gives you up to 15 days hands-free in a single-cat home.”"
+    },
+    "ghz5": {
+     "v": 0,
+     "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+     "q": "“App Connection: 2.4 GHz Wi-Fi”"
+    },
+    "wmax_lb": {
+     "v": 22,
+     "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+     "q": "“Cat Weight Limit: 3.3 - 22 lbs (1.5-10 kg)”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://www.petkit.com/products/purobot-max-3-automatic-cat-litter-box",
+     "q": "“Cat Weight Limit: 3.3 - 22 lbs (1.5-10 kg)”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-max3"
   },
@@ -1282,6 +1738,23 @@
     "url": "https://petlibro.com/products/luma-smart-litter-box",
     "q": "“Placing it on a carpet may cause inaccurate weight readings and reduce the effectiveness of its triple-safety check system.”"
    },
+   "dims": {
+    "drawer_l": {
+     "v": 11,
+     "url": "https://petlibro.com/products/luma-smart-litter-box",
+     "q": "“2.9 gal (11 L) capacity, stores up to 7 days of waste for 2 cats”"
+    },
+    "wmax_lb": {
+     "v": 22,
+     "url": "https://petlibro.com/products/luma-smart-litter-box",
+     "q": "“Designed for cats weighing between 2.2 lb (1 kg) and 22 lb (10 kg).”"
+    },
+    "wmin_lb": {
+     "v": 2.2,
+     "url": "https://petlibro.com/products/luma-smart-litter-box",
+     "q": "“Designed for cats weighing between 2.2 lb (1 kg) and 22 lb (10 kg).”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-luma"
   },
   {
@@ -1354,6 +1827,43 @@
     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
     "q": "“it is not suitable for cats weighing less than 3 kilograms”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 14,
+     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+     "q": "“Scooper Ultra For Multi-Cat 14-day Waste Capacity for 1 Cat”"
+    },
+    "ghz5": {
+     "v": 1,
+     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+     "q": "“The Scooper Pro Ultra supports both 2.4GHz and 5GHz Wi-Fi”"
+    },
+    "unit_d_in": {
+     "v": 23.6,
+     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+     "q": "“Height: 28\" (71cm) Width: 22.8\" (58cm) Depth: 23.6\" (60cm)”"
+    },
+    "unit_h_in": {
+     "v": 28,
+     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+     "q": "“Height: 28\" (71cm) Width: 22.8\" (58cm) Depth: 23.6\" (60cm)”"
+    },
+    "unit_w_in": {
+     "v": 22.8,
+     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+     "q": "“Height: 28\" (71cm) Width: 22.8\" (58cm) Depth: 23.6\" (60cm)”"
+    },
+    "wmax_lb": {
+     "v": 22,
+     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+     "q": "“Suitable for cats weighing between 3.3 lbs to 22 lbs (1.5kg – 10kg)”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://www.catlinkus.com/products/catlink-ai-cat-litter-box-scooper-pro-ultra",
+     "q": "“Suitable for cats weighing between 3.3 lbs to 22 lbs (1.5kg – 10kg)”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catlink-ultra"
   },
   {
@@ -1417,6 +1927,28 @@
     "t": "Cloud video playback is a one-year free trial, then a paid CATLINK cloud plan.",
     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
     "q": "“Every device includes a one-year complimentary trial of cloud video playback”"
+   },
+   "dims": {
+    "entry_w_in": {
+     "v": 17,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+     "q": "“The 17-inch-wide entrance”"
+    },
+    "unit_d_in": {
+     "v": 25.2,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+     "q": "“Width: 21.3 in (540 mm) Depth: 25.2 in (640 mm) Height: 32.1 in (815 mm)”"
+    },
+    "unit_h_in": {
+     "v": 32.1,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+     "q": "“Width: 21.3 in (540 mm) Depth: 25.2 in (640 mm) Height: 32.1 in (815 mm)”"
+    },
+    "unit_w_in": {
+     "v": 21.3,
+     "url": "https://www.catlinkus.com/products/catlink-self-cleaning-litter-box-scoop-robot-pro",
+     "q": "“Width: 21.3 in (540 mm) Depth: 25.2 in (640 mm) Height: 32.1 in (815 mm)”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catlink-scoop-robot-pro"
   },
@@ -1485,6 +2017,23 @@
     "t": "It needs a cold-water line, a drain or toilet, power and Wi-Fi, and stops without a SaniSolution cartridge.",
     "url": "https://www.catgenie.com/products/sanisolution-cartridge-scent-free",
     "q": "“The CatGenie will not run without a SaniSolution Cartridge”"
+   },
+   "dims": {
+    "unit_h_in": {
+     "v": 21,
+     "url": "https://www.catgenie.com/pages/faq",
+     "q": "“All CatGenie models are 19.25\" wide, 24.5\" long and 21\" high, including the removable Cartridge”"
+    },
+    "unit_w_in": {
+     "v": 19.25,
+     "url": "https://www.catgenie.com/pages/faq",
+     "q": "“All CatGenie models are 19.25\" wide, 24.5\" long and 21\" high, including the removable Cartridge”"
+    },
+    "wmax_lb": {
+     "v": 20,
+     "url": "https://www.catgenie.com/pages/faq",
+     "q": "“two cats who weigh up to 20 lbs each”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catgenie-ai"
   },
@@ -1562,6 +2111,23 @@
     "url": "https://www.catgenie.com/products/catgenie-whoosh",
     "q": "“Cold water line, laundry drainpipe or toilet, electric outlet and Wi-Fi required for one-time setup.”"
    },
+   "dims": {
+    "unit_h_in": {
+     "v": 21,
+     "url": "https://www.catgenie.com/pages/faq",
+     "q": "“All CatGenie models are 19.25\" wide, 24.5\" long and 21\" high, including the removable Cartridge”"
+    },
+    "unit_w_in": {
+     "v": 19.25,
+     "url": "https://www.catgenie.com/pages/faq",
+     "q": "“All CatGenie models are 19.25\" wide, 24.5\" long and 21\" high, including the removable Cartridge”"
+    },
+    "wmax_lb": {
+     "v": 20,
+     "url": "https://www.catgenie.com/pages/faq",
+     "q": "“one-three cats who weigh up to 20 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-catgenie-whoosh"
   },
   {
@@ -1626,6 +2192,33 @@
     "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
     "q": "“The SC01 is intended for cats over 4 months old weighing approximately 3 to 22 lbs”"
    },
+   "dims": {
+    "drawer_l": {
+     "v": 5,
+     "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+     "q": "“Litter Bin Capacity 5L”"
+    },
+    "step_in_in": {
+     "v": 4.8,
+     "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+     "q": "“Entrance Height 4.8 in”"
+    },
+    "unit_h_in": {
+     "v": 20.4,
+     "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+     "q": "“LxWxH 20.87x21.85x 20.4 inches”"
+    },
+    "wmax_lb": {
+     "v": 18,
+     "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+     "q": "“The SC01 is suitable for cats over 4 months old weighing approximately 3 to 18 lbs”"
+    },
+    "wmin_lb": {
+     "v": 3,
+     "url": "https://meowant.com/products/self-cleaning-cat-litter-box",
+     "q": "“The SC01 is suitable for cats over 4 months old weighing approximately 3 to 18 lbs”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc01"
   },
   {
@@ -1689,6 +2282,43 @@
     "t": "Meowant does not recommend it for cats with real mobility limits; the entry is 8 in up.",
     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
     "q": "“It is not recommended for cats with significant mobility limitations or difficulty entering or leaving the litter box”"
+   },
+   "dims": {
+    "drawer_days": {
+     "v": 14,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+     "q": "“6.7L Extra-Large Waste Container Go up to 14 days without emptying”"
+    },
+    "drawer_l": {
+     "v": 6.7,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+     "q": "“6.7L Extra-Large Waste Container Go up to 14 days without emptying”"
+    },
+    "ghz5": {
+     "v": 0,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+     "q": "“Supports 2.4GHz Wi-Fi only. With the AIRPET APP”"
+    },
+    "step_in_in": {
+     "v": 8,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+     "q": "“Entrance Height 8 in”"
+    },
+    "unit_h_in": {
+     "v": 22.48,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+     "q": "“L×W×H 24.8×20×22.48 inches”"
+    },
+    "wmax_lb": {
+     "v": 30,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+     "q": "“Cat Weight 3.3-30lbs”"
+    },
+    "wmin_lb": {
+     "v": 3.3,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc09",
+     "q": "“Cat Weight 3.3-30lbs”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc09"
   },
@@ -1758,6 +2388,38 @@
     "url": "https://cdn.shopify.com/s/files/1/0697/3466/2441/files/MW-SC10_user_manaul.pdf?v=1793607111",
     "q": "“For a single cat, we recommend replacing daily in summer, and every 2-3 days in spring/autumn”"
    },
+   "dims": {
+    "drawer_days": {
+     "v": 15,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+     "q": "“An 11.9L waste drawer offers up to 15 days without scooping”"
+    },
+    "drawer_l": {
+     "v": 11.9,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+     "q": "“An 11.9L waste drawer offers up to 15 days without scooping”"
+    },
+    "offline_ok": {
+     "v": 1,
+     "url": "https://cdn.shopify.com/s/files/1/0697/3466/2441/files/MW-SC10_user_manaul.pdf?v=1793607111",
+     "q": "“you can use the litter box with control button only or download APP”"
+    },
+    "step_in_in": {
+     "v": 9.48,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+     "q": "“Entrance Height 9.48 in”"
+    },
+    "unit_h_in": {
+     "v": 21.26,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+     "q": "“L×W×H 25.79\"×16.93\"×21.26\"”"
+    },
+    "wmax_lb": {
+     "v": 30,
+     "url": "https://meowant.com/products/meowant-self-cleaning-cat-litter-box-mw-sc10",
+     "q": "“Multi-cat households (up to 30 lbs)”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-sc10"
   },
   {
@@ -1819,6 +2481,13 @@
     "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
     "q": "“M9 works best with uniform 2–4 mm bentonite clay litter or mineral litter”"
    },
+   "dims": {
+    "step_in_in": {
+     "v": 10.2,
+     "url": "https://neakasa.com/products/neakasa-m9-smart-litter-box",
+     "q": "“Entry Height 26cm / 10.2''”"
+    }
+   },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-neakasa-m9"
   },
   {
@@ -1858,7 +2527,7 @@
     "src": [
      {
       "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-6-pack/PAC00-14377/",
-      "q": "“Fresh Crystal 6-Pack 35% Off First Autoship $139.99”"
+      "q": "“Fresh Crystal 6-Pack 50% Off First Autoship $139.99”"
      },
      {
       "url": "https://www.petsafe.com/p/scoopfree-premium-blue-crystal-litter-trays-1-pack/PAC00-14229/",
@@ -1878,6 +2547,13 @@
     "t": "PetSafe's manual says it is not meant for disabled or very old cats, and rates it best under 15 lb.",
     "url": "https://cdn.sanity.io/files/d075r9p6/production/cab271c320a49e42a84525cc3f41b8b7cd0ed721.pdf",
     "q": "“Not intended for use by handicapped, incapacitated or very old cats”"
+   },
+   "dims": {
+    "drawer_days": {
+     "v": 30,
+     "url": "https://www.petsafe.com/p/automatic-litter-box-scoopfree-pro-legacy/PAL00-16805/",
+     "q": "“A single tray can last up to 30 days in a single-cat home”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-crystal-pro-legacy"
   },
@@ -1950,6 +2626,43 @@
     "t": "PetPivot's page says empty every 7-10 days in mild weather; its manual says every 5 days for one cat, never past 7.",
     "url": "https://cdn.shopify.com/s/files/1/0563/2075/3760/files/AS12_Instruction_Manual_compressed.pdf?v=1772105544",
     "q": "“every 5 days for a single-cat household, with a maximum limit of 7 days”"
+   },
+   "dims": {
+    "drawer_days": {
+     "v": 12,
+     "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+     "q": "“The 8 L bin offers up to approximately 12 days of capacity for one cat under suitable conditions”"
+    },
+    "drawer_l": {
+     "v": 8,
+     "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+     "q": "“The 8 L bin offers up to approximately 12 days of capacity for one cat under suitable conditions”"
+    },
+    "offline_ok": {
+     "v": 1,
+     "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+     "q": "“Simple physical controls work without Bluetooth or Wi-Fi”"
+    },
+    "unit_d_in": {
+     "v": 15.75,
+     "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+     "q": "“Height 55.5 cm / 21.85 in Width 53.5 cm / 21.06 in Depth 40 cm / 15.75 in”"
+    },
+    "unit_h_in": {
+     "v": 21.85,
+     "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+     "q": "“Height 55.5 cm / 21.85 in Width 53.5 cm / 21.06 in Depth 40 cm / 15.75 in”"
+    },
+    "unit_w_in": {
+     "v": 21.06,
+     "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+     "q": "“Height 55.5 cm / 21.85 in Width 53.5 cm / 21.06 in Depth 40 cm / 15.75 in”"
+    },
+    "wmin_lb": {
+     "v": 3,
+     "url": "https://petpivot.com/products/autoscooper-12-lite-automatic-litter-box",
+     "q": "“Automatic mode is intended for cats over 3 lb and older than 6 months”"
+    }
    },
    "url": "https://vettedfur.com/data/automatic-litter-boxes/#box-petpivot-as12-lite"
   }
